@@ -7,7 +7,7 @@
   {
     "path": "dist/_headers",
     "parts": [],
-    "sha256": "ff72cda0a07f87ff61c23e778609afa4fd6789888d091bfbf7c3decea28758b9"
+    "sha256": "7ede5604f284d437742687e283390b1a4b0984bf3b39026f9aa383bdbe1fe0ca"
   },
   {
     "path": "dist/apple-touch-icon.png",
@@ -332,7 +332,7 @@
   {
     "path": "dist/index.html",
     "parts": [],
-    "sha256": "fff9537f825035f6010a3d9c68b9d1ab483d08bea44f3980e8737fd5841f5305"
+    "sha256": "e0f680fff2ebfb7be7806b683404264388325e570ef0bf46cfee3ccc0d109782"
   },
   {
     "path": "dist/islik.css",
