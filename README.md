@@ -17,7 +17,7 @@ TerraTrace, uydu görüntülerini kullanarak arazi örtüsündeki değişimi öl
 
 <sub>Çökertme, Milas · Sentinel-2 L2A · Contains modified Copernicus Sentinel data 2020, 2023, 2026.</sub>
 
-2020 ve 2026 görüntülerinin ikisinde de sınıflandırılabilen ortak alan 2.120,31 hektar. Bu alanda ağaç örtüsü 1.144,81 hektardan 532,99 hektara geriledi. **Net azalış 611,82 hektar.** [Değişim haritası](https://terratrace.tugcetay.tr/?alan=cokertme&katman=degisim&ilk=2020&son=2026&sinif=1), ağaç örtüsünün nerede azaldığını, nerede arttığını ve nerede korunduğunu ayrı ayrı gösterir.
+2020 ve 2026 görüntülerinin ikisinde de sınıflandırılabilen ortak alan 2.120,31 hektar. Bu alanda ağaç örtüsü 1.144,81 hektardan 532,99 hektara geriledi. **Sınıflanmış alandaki net fark −611,82 hektar.** Puan eşiği 50 ve 60 olduğunda ortak alan da değişir. Fark sırasıyla −801,90 ve −445,15 hektar olur. [Değişim haritası](https://terratrace.tugcetay.tr/?alan=cokertme&katman=degisim&ilk=2020&son=2026&sinif=1), ağaç örtüsünün nerede azaldığını, nerede arttığını ve nerede korunduğunu ayrı ayrı gösterir.
 
 ## Çalışma alanı ve çıktılar
 
@@ -41,6 +41,12 @@ Güncel veri seti Türkiye’de **13 çalışma alanını** kapsar. Her alan iç
 | 2031–2040 | Her sınıf için geçmiş gözlemlerden ve modelden elde edilen yıllık geçiş oranları kullanılır. İki kaynak da mevcutsa gözlemlerin ağırlığı %60, modelin ağırlığı %40’tır. |
 
 Eğitim dışında tutulan yedi kesitteki 70.000 hücrenin **%69,04**’ünde model ve ESA WorldCover aynı sınıfı belirledi. WorldCover da uydu görüntülerinden üretildiği için bu oran sahadaki doğruluğu tek başına göstermez. Gelecek haritaları, seçilen varsayımlara bağlı senaryolardır.
+
+## Sonuçları yorumlama
+
+Keşfet’te seçilen dönem ve sınıf Tam Atlas’a aktarılır. Arazi raporu, karşılaştırılan alanı, sınıf giriş ve çıkışlarını ve ek kontrolleri birlikte gösterir. 50, 55 ve 60 puanla yapılan hesaplarda veya ikinci tarihin dört yönde 4 m kaydırıldığı sabit alan deneyinde yön tersine dönerse sonuç “Yön belirsiz” olarak işaretlenir. 2022, 2025 ve 2026 için mayıs ve ağustos çekimleri ayrıca karşılaştırılabilir. [Kontrollerin kapsamı](https://terratrace.tugcetay.tr/sinirlar.html#duyarlilik)
+
+Senaryolar tam kesit üzerinde hesaplanır ve sonra seçilen sınıra kırpılır. 61 kesitin geçmiş sınamasında 2022–2026 ve 2023–2026 dönemi için geçiş F1 puanları sırasıyla 0,3617 ve 0,4016 oldu. Saha doğrulaması ve 2035–2040 için eşdeğer uzunlukta bağımsız bir sınama henüz yok.
 
 ## Web uygulamasının mimarisi
 

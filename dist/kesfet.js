@@ -64,20 +64,65 @@ function syncURL(){
  for(const [p,v] of [['alan',key],['katman',modes[view]],['ilk',a],['son',b],['sinif',$('kind').value]])url.searchParams.set(p,v);
  history.replaceState(null,'',url);
 }
+const landScopes=new Map();
+function scientificScope(site){
+ if(!landScopes.has(site)){
+  const pending=Promise.all([getData('/puan/'+site+'.json'),getData('/veri/degisim.json'),getLayers(site)]).then(async ([record,details,maps])=>{
+   const d=yerler[site],q=await TerraQuality.open(record,site,d,d.dates),weights=new Float64Array(d.w*d.h);
+   for(const [y,layer] of Object.entries(maps)){
+    const cells=unpack(layer,weights.length);
+    if(q.record.products[y]!==details[site].products[y])throw Error('Ürün uyuşmuyor.');
+    for(let i=0;i<cells.length;i++){
+     if((cells[i]===7?0:cells[i])!==TerraQuality.base(q.bands[y][i]))throw Error('Puan ve sınıf uyuşmuyor.');
+     if(y==='2018'&&cells[i]!==7)weights[i]=.04
+    }
+   }
+   for(const [i,z] of details[site].weights)weights[i]=z;
+   return TerraQuality.scope(q,weights)
+  }).catch(err=>{landScopes.delete(site);layers.delete('/puan/'+site+'.json');throw err});
+  landScopes.set(site,pending);
+ }
+ return landScopes.get(site)
+}
+async function sensitivity(site,a,b){
+ const q=TerraQuality.calc(await scientificScope(site),a,b),[area,start,end]=yerler[site].pairs[a+b];
+ if(!q||Math.abs(q.common-area)>1e-6||start.some((v,j)=>Math.abs(q.rows[j+1].levels[1]-end[j]+v)>1e-6))throw Error('Kapsam uyuşmuyor.');
+ return q
+}
+let measureID=0;
 function updateMeasure(){
- const d=focused(),[a,b]=periods[mode()],k=+$('kind').value;
- const [area,before,after]=d.pairs[a+b],v1=before[k-1],v2=after[k-1],diff=v2-v1;
- const rounded=x=>x>0&&x<.005?'<0,01':f(x);
- $('net').textContent=(Math.abs(diff)<1e-6?'0,00':(diff<0?'−':'+')+rounded(Math.abs(diff)))+' ha';
- $('story').textContent='Ortak alanda '+labels[k].toLocaleLowerCase('tr')+' '+a+'–'+b+' arasında '+(Math.abs(diff)<1e-6?' '+rounded(v1)+' hektar olarak kaldı.':rounded(v1)+' hektardan '+rounded(v2)+' hektara '+(diff<0?'geriledi.':'çıktı.'));
+ const d=focused(),[a,b]=periods[mode()],k=+$('kind').value,site=key,ticket=++measureID;
+ const [area,before,after]=d.pairs[a+b],v1=before[k-1],v2=after[k-1];
+ $('full').href=$('navFull').href='/atlas.html?'+new URLSearchParams({alan:key,ilk:a,son:b,sinif:k});
  $('area').textContent=f(area)+' ha';
  $('percent').textContent='%'+f(area/d.area*100);
- $('full').href=$('navFull').href='/atlas.html?alan='+key;
  $('classLabel').textContent=classes[k]+' · '+a+'–'+b;
  $('expandedKind').value=k;
  const t=document.createElement('canvas').getContext('2d');
  const sel=$('kind');t.font=getComputedStyle(sel).font||'bold 18px "DM Sans"';
  sel.style.width=(Math.ceil(t.measureText(classes[k]).width)+29)+'px';
+ const box=$('quality'),story=$('story'),net=$('net');
+ $('stage').removeAttribute('aria-description');
+ net.textContent='…';story.textContent='Karşılaştırma denetleniyor…';box.hidden=true;
+ $('flow').textContent='';$('explain').textContent='';$('summaryQuality').textContent='';
+ $('qualityDetails').open=false;
+ sensitivity(site,a,b).then(q=>{
+  if(ticket!==measureID)return;
+  const r=q.rows[k],decision=r.fragile?'Yön belirsiz':!q.common?'Ortak alan yok':'';
+  const uncertain=!!decision||r.opposing||q.common<q.area/2||!q.shiftArea||!q.c60;
+  net.textContent=decision||TerraQuality.delta(r.levels[1])+' ha';
+  story.textContent=q.common?a+' ve '+b+' için ortak alandaki sınıf toplamları '+TerraQuality.num(v1)+' ve '+TerraQuality.num(v2)+' ha.':'Bu iki tarihte karşılaştırılabilir alan bulunamadı.';
+  $('flow').textContent=q.common?'Giren '+TerraQuality.num(r.gain)+' ha  ·  Çıkan '+TerraQuality.num(r.loss)+' ha':'';
+  box.hidden=false;box.classList.toggle('caution',uncertain);
+  $('summaryQuality').textContent=r.notes.join(' ');
+  const ex=TerraQuality.explain(q,k)+' Optik kodu eksik '+f(q.excludedOptical)+' ha, puan eşiğinde elenen '+f(q.excludedScore)+' ha. Her eşik kendi ortak alanını kullanır. Kayma deneyi varsayımsaldır. Bu değerler güven aralığı vermez.';
+  $('explain').textContent=ex;
+  $('stage').setAttribute('aria-description',r.notes.join(' '));
+  $('classLabel').textContent=classes[k]+' · '+a+'–'+b+(decision?' · '+decision:'');
+ }).catch(()=>{
+  if(ticket!==measureID)return;
+  net.textContent='—';story.textContent='Duyarlılık kontrolü tamamlanamadı. Sayfayı yenileyerek tekrar dene.';
+ })
 }
 function slide(){
  const amount=Number($('slider').value),[a,b]=periods[mode()];
@@ -171,10 +216,12 @@ async function compare(site,[a,b],k,canvas){
  const m=changeMap(yerler[site],maps[a],maps[b],k,meta,canvas);
  return {m,meta};
 }
-function comparisonCSV(d,a,b,k,m,meta){
+function comparisonCSV(d,a,b,k,m,meta,q){
  const fields=['Alan','Sınıf','İlk tarih','Son tarih','Kesit ha','Ortak ha','Ortak %','İlk ha','Son ha','Giren ha','Çıkan ha','Net ha','EPSG','İlk ürün','Son ürün'];
  const nums=[d.area,m.valid,100*m.valid/d.area,m.start,m.end,m.gain,m.loss,m.net].map(t=>t==null?'':t.toFixed(8).replace('.',','));
  const values=[meta.name,classes[k],d.dates[a],d.dates[b],...nums,meta.epsg,meta.products[a],meta.products[b]];
+ fields.push(...TerraQuality.columns);
+ values.push(...TerraQuality.values(q,k).map(v=>typeof v==='number'?v.toFixed(9).replace(/\.?0+$/,'').replace('.',',')||'0':v??''));
  return '\ufeff'+fields.join(';')+'\r\n'+values.join(';')+'\r\n';
 }
 $('csv').onclick=async()=>{
@@ -183,7 +230,7 @@ $('csv').onclick=async()=>{
  $('csvStatus').textContent='CSV hazırlanıyor…';
  try{
   const {m,meta}=await compare(site,[a,b],k);
-  const csv=comparisonCSV(d,a,b,k,m,meta);
+  const csv=comparisonCSV(d,a,b,k,m,meta,await sensitivity(site,a,b));
   const link=document.createElement('a');
   link.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
   link.download='TerraTrace_'+site+'_'+d.dates[a]+'_'+d.dates[b]+'_'+k+'.csv';

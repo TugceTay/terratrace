@@ -17,12 +17,17 @@
   {
     "path": "dist/atlas.html",
     "parts": [],
-    "sha256": "dc227882d5f87587f845085e077d5b7efcfbebc3f7e0652c89dc3911278c463d"
+    "sha256": "b4f10f65d9025bda56b0eb505f397c101dfc5953532ea1afef84e4cf8b2bd2b3"
   },
   {
     "path": "dist/cep.html",
     "parts": [],
     "sha256": "b95ecafe52e384073cf4e2a35078e15968d4d1a65395125d493ab7667f3fb6a6"
+  },
+  {
+    "path": "dist/duyarlilik.js",
+    "parts": [],
+    "sha256": "f4f2712ee82fa5e8a1100e8fb5b4cc3570e66d2fee42da6b3c8dbad328ec3738"
   },
   {
     "path": "dist/favicon.ico",
@@ -327,7 +332,7 @@
   {
     "path": "dist/index.html",
     "parts": [],
-    "sha256": "ea201a532cf5a9132ae39d294f61844c10e0c72f750333ecf7cf6a757f6658dc"
+    "sha256": "fff9537f825035f6010a3d9c68b9d1ab483d08bea44f3980e8737fd5841f5305"
   },
   {
     "path": "dist/islik.css",
@@ -337,12 +342,12 @@
   {
     "path": "dist/kesfet.css",
     "parts": [],
-    "sha256": "e3043adf9b6ef619f5f1c48d447d5063d045892c635c882e57ce8ecdc619f022"
+    "sha256": "8aca06536af4db165a9489148a1a056eb3521ee2e1926406a9bc69c23141068b"
   },
   {
     "path": "dist/kesfet.js",
     "parts": [],
-    "sha256": "97c2c0014d8c5c5e0e16e82007fd707936783b93aa32d6a98390e78a221d33e7"
+    "sha256": "63d8ed7322de33a096e6630231545b8f849b3bda07aeaafff7b0525a952f0d77"
   },
   {
     "path": "dist/kesit/akbelen.bin",
@@ -454,7 +459,7 @@
   {
     "path": "dist/kilavuz.html",
     "parts": [],
-    "sha256": "472657885c2cd2c61b9121b06bb18b99ce6219c822bcd9a6cedd2d4bb5ced936"
+    "sha256": "b237a9954188834e02a1cd50cdbbe910377ad3b9e05171cf4c2e1e0f0f59da4f"
   },
   {
     "path": "dist/marka/TerraTrace-koyu-zemin.svg",
@@ -504,12 +509,77 @@
   {
     "path": "dist/ornek/akbelen.pdf",
     "parts": [],
-    "sha256": "84cd0bf3f702ce1edbc909ea2fa67e1c91491a758f6e2e61b4241bd60694e554"
+    "sha256": "47b13ce6c5b5f0103fe044b4fbf313a973ffd030debffcf8ed5f67a96b8ff116"
   },
   {
     "path": "dist/ortak.css",
     "parts": [],
     "sha256": "3300fb5c386f6fcbf9c7fbeb5b75cc1d78ba077f975cb791b3420888456cd94d"
+  },
+  {
+    "path": "dist/puan/akbelen.json",
+    "parts": [],
+    "sha256": "557ea3b79ddc4956b242f82f674d77d5c1a2051e672113cf28b1286a7fee1aa4"
+  },
+  {
+    "path": "dist/puan/aksaray.json",
+    "parts": [],
+    "sha256": "d07f4ff1d255e49769f0705b702775ca824aafd73db7952a639e9d1f5228b7b0"
+  },
+  {
+    "path": "dist/puan/bafa.json",
+    "parts": [],
+    "sha256": "23600442a3fdac1b82ed72e8fa814952cff9cdb9f35e68d8d4bcabe3d372b46c"
+  },
+  {
+    "path": "dist/puan/cokertme.json",
+    "parts": [],
+    "sha256": "0bbf4a784fe2054c4c57aa6b21a9827b303f9a634c63bbbc58cfa79cf50af6d4"
+  },
+  {
+    "path": "dist/puan/denizli.json",
+    "parts": [],
+    "sha256": "1ff53d88e9dd04e5e37ac3db6b306f5e241039283407086e8d9e925df80b76dc"
+  },
+  {
+    "path": "dist/puan/edirne.json",
+    "parts": [],
+    "sha256": "3fcc91e39527be2a420eeb321d6c4c8a05620844d609fb91f140d4ae94e6cc8b"
+  },
+  {
+    "path": "dist/puan/gaziantep.json",
+    "parts": [],
+    "sha256": "f25bacb340866ebed1cebf0697921b5718260ed4cc10d330c62caccef4c5ff3e"
+  },
+  {
+    "path": "dist/puan/istanbul.json",
+    "parts": [],
+    "sha256": "ee4318469b248ffb7fde2ceaf97196b1be3232618abb236b30a3d98abfefa47d"
+  },
+  {
+    "path": "dist/puan/manavgat.json",
+    "parts": [],
+    "sha256": "69043ebc2bfb881443402a9c0ec4e8749e202683aa5bae628a1b6cc0492584b0"
+  },
+  {
+    "path": "dist/puan/rize.json",
+    "parts": [],
+    "sha256": "0099302480f255ce87f8eb81d247f8043581194d5f01976fbff9f965d76d25fb"
+  },
+  {
+    "path": "dist/puan/samsun.json",
+    "parts": [],
+    "sha256": "d5bc9df435c3b5b876aa165c191ed5f453a4dd3ca29eb6962a0ad676cb715da4"
+  },
+  {
+    "path": "dist/puan/talas.json",
+    "parts": [],
+    "sha256": "7d4b2c6b41737700f1054471a4410273ab3a62b218754aedbc8037f5a83543e1"
+  },
+  {
+    "path": "dist/puan/van.json",
+    "parts": [],
+    "sha256": "8b6947d61952b54b20b2a68f646eff56dbe974a895d2c6b7d5e9634eba32c1ac"
   },
   {
     "path": "dist/rapor/Arsiv52.txt",
@@ -519,7 +589,7 @@
   {
     "path": "dist/rapor/Bafa.txt",
     "parts": [],
-    "sha256": "d3e63eb80583e885b4567d90708f3101946af755f422d75b0fa71998213ba3f9"
+    "sha256": "95293ae3f565c692e81dbbdef4876ff6e37f6442435a72f8b1082c863501d650"
   },
   {
     "path": "dist/rapor/Bolge_Guveni.txt",
@@ -631,7 +701,7 @@
   {
     "path": "dist/sinirlar.html",
     "parts": [],
-    "sha256": "b7f460f32395804a441f9819591a548bcbd7cd80c289a4c81e3393f3ea57f840"
+    "sha256": "16ff003e6fd1fa956f6c7e5333d50f11a1d18f38c79843bedca61042fc0d9f03"
   },
   {
     "path": "dist/tema.js",
@@ -656,6 +726,6 @@
   {
     "path": "dist/yontem.html",
     "parts": [],
-    "sha256": "7b9a192349bf1ca11dd1645d42ba0935c84c3e408f8ea0b5a26acdbacef11ca5"
+    "sha256": "2d29ec9e609434eb8ea191fe6686b3cfc5f0bc10db25975df653be2eef7bf92e"
   }
 ]

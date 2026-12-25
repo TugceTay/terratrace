@@ -3,7 +3,7 @@
 <link rel="preload" href="/harf/name.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/harf/text.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="/ortak.css"><link rel="stylesheet" href="/kesfet.css">
-<script src="/tema.js"></script><script src="/yerler.js" defer></script><script src="/kesfet.js" defer></script>
+<script src="/tema.js"></script><script src="/yerler.js" defer></script><script src="/duyarlilik.js" defer></script><script src="/kesfet.js" defer></script>
 <meta name="author" content="Tuğçe Tay"><link rel="author" href="https://tugcetay.tr/">
 <!-- GitHub mark, Primer Octicons
 MIT License
@@ -86,7 +86,8 @@ SOFTWARE.-->
   </button>
   <div id="result" aria-live="polite">
    <div class="measure"><label class="selectable"><select id="kind" aria-label="Değişimi incelenecek arazi örtüsü"></select><svg class="icon"><use href="#down"/></svg></label><strong id="net"></strong></div>
-   <p id="story"></p>
+   <p id="story"></p><p id="flow"></p>
+   <div id="quality" hidden><p id="summaryQuality"></p><details id="qualityDetails"><summary>Sonuç ne kadar değişiyor?</summary><p id="explain"></p><a href="/sinirlar.html#duyarlilik">Deneyin sınırları →</a></details></div>
    <div class="coverage"><button id="info" aria-haspopup="dialog">Ortak alan <svg class="icon"><use href="#read"/></svg></button><span id="area"></span><span id="percent"></span></div>
   </div>
   <div class="resultActions">

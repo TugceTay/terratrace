@@ -297,3 +297,15 @@ html:has(dialog[open]),html.big{overflow:hidden}
  html[data-ao-theme=dark] dialog::backdrop{background:#100d14bf}
 }
 @media print{.utility,nav,.archive,.references,#expand,dialog,.resultActions,.grip{display:none!important}.spread{display:block}.engraving{width:30%;position:static}.shell{width:100%}.stage{width:80%;margin:auto}*{print-color-adjust:exact}}
+
+#story{min-height:0;margin-bottom:6px}
+#quality{font-size:.886rem;line-height:1.38;margin:9px 0 13px;color:var(--quiet)}
+#summaryQuality{line-height:1.4}
+#quality.caution #summaryQuality{border-inline-start:3px solid #b04a2d;padding-inline-start:10px;font-weight:600;color:var(--ink2)}
+#flow{font-size:.89rem;line-height:1.4;font-variant-numeric:tabular-nums}
+#quality summary,#quality a{cursor:pointer;color:var(--blue);font-weight:600;padding:6px 0 0}
+#explain{margin:7px 0 0}
+#qualityDetails[open]{padding-bottom:4px}
+.engraving{margin:15px 0 8px}
+.engraving svg{max-height:100px}
+@media(max-width:760px){#quality{margin-bottom:9px}#quality summary{min-height:32px}}
