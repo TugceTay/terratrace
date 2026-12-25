@@ -1,0 +1,22 @@
+{
+  "type": "Feature",
+  "properties": {
+    "ad": "Akbelen · örnek çizim",
+    "not": "Yazılım denemesi için oluşturulmuş temsili sınır. Parsel, maden, orman veya idari alan sınırı olarak kullanılamaz."
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [[
+      [27.832, 37.156],
+      [27.855, 37.154],
+      [27.866, 37.160],
+      [27.881, 37.158],
+      [27.891, 37.179],
+      [27.880, 37.190],
+      [27.840, 37.192],
+      [27.829, 37.181],
+      [27.837, 37.171],
+      [27.832, 37.156]
+    ]]
+  }
+}

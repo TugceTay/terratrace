@@ -1,0 +1,661 @@
+[
+  {
+    "path": "dist/404.html",
+    "parts": [],
+    "sha256": "946df261ba82be32ff5c936a9c27fd5ead37cf27a41a1a8935e2ec1329aac3bd"
+  },
+  {
+    "path": "dist/_headers",
+    "parts": [],
+    "sha256": "ff72cda0a07f87ff61c23e778609afa4fd6789888d091bfbf7c3decea28758b9"
+  },
+  {
+    "path": "dist/apple-touch-icon.png",
+    "parts": [],
+    "sha256": "2edad5c7a186c16704b742e3c8afcd020ebf7f4e59c4491543cd3a68805e6428"
+  },
+  {
+    "path": "dist/atlas.html",
+    "parts": [],
+    "sha256": "dc227882d5f87587f845085e077d5b7efcfbebc3f7e0652c89dc3911278c463d"
+  },
+  {
+    "path": "dist/cep.html",
+    "parts": [],
+    "sha256": "b95ecafe52e384073cf4e2a35078e15968d4d1a65395125d493ab7667f3fb6a6"
+  },
+  {
+    "path": "dist/favicon.ico",
+    "parts": [],
+    "sha256": "02d3155e12d46bb0b38a78f7610e0776f741bf79f228339b5e57c6743716ac8f"
+  },
+  {
+    "path": "dist/gozlem/akbelen-2020.jpg",
+    "parts": [],
+    "sha256": "02b1d99c74d5d2ceb9099a183a8e967d1e3a07aa315b78ebd33eb8085a741e83"
+  },
+  {
+    "path": "dist/gozlem/akbelen-2023.jpg",
+    "parts": [],
+    "sha256": "a43de8e175f79115e20e60c5d51e0635a8bcc9f4e050db7bec28f5138e709a23"
+  },
+  {
+    "path": "dist/gozlem/akbelen-2026.jpg",
+    "parts": [],
+    "sha256": "47d3c57467cb4b570bc43de3cccbd2b749442bf8b5a50612b92b7935f4cff156"
+  },
+  {
+    "path": "dist/gozlem/akbelen.json",
+    "parts": [],
+    "sha256": "c8933943fecb33c7de4562c8559a303357949e51857b93b5c27eda8b20ec2853"
+  },
+  {
+    "path": "dist/gozlem/aksaray-2020.jpg",
+    "parts": [],
+    "sha256": "f7478eb3b0ac887e514efb3417d08c05bd080a43440b0daa60c782933ce290ab"
+  },
+  {
+    "path": "dist/gozlem/aksaray-2023.jpg",
+    "parts": [],
+    "sha256": "ece521cd2aa62618abcf54b3496722c47ad250e3fb31b8e02a009ccdf5d0a32f"
+  },
+  {
+    "path": "dist/gozlem/aksaray-2026.jpg",
+    "parts": [],
+    "sha256": "cc981db91b923d1666249c7367ce8d700f90df8dc34eaabbd0241b528feb533f"
+  },
+  {
+    "path": "dist/gozlem/aksaray.json",
+    "parts": [],
+    "sha256": "aa82b671a3344aeaa6099b93fe0474510e3ed07000d4edac8a126490a18f57a6"
+  },
+  {
+    "path": "dist/gozlem/bafa-2020.jpg",
+    "parts": [],
+    "sha256": "1cc0be6ca6fd75944dbb37b6b35f6653d18af67e785eb8b6a02a75c38382e983"
+  },
+  {
+    "path": "dist/gozlem/bafa-2023.jpg",
+    "parts": [],
+    "sha256": "13d30d2e0b1af64775e2639567927f59e218d37191f70eedf243df951fe40e7f"
+  },
+  {
+    "path": "dist/gozlem/bafa-2026.jpg",
+    "parts": [],
+    "sha256": "8bca3597c9d6d5ddc555ab07397485e1ba02628d90d3d9bca287967daf167a35"
+  },
+  {
+    "path": "dist/gozlem/bafa.json",
+    "parts": [],
+    "sha256": "56d64a8476d1761377da943792b409603188cde14f9ea2a364a75da41e1a8182"
+  },
+  {
+    "path": "dist/gozlem/cokertme-2020.jpg",
+    "parts": [],
+    "sha256": "48aa23b4a9f93cc33db8631c540ef5f0d5d9cad7fdb60b4d18266103b7aed291"
+  },
+  {
+    "path": "dist/gozlem/cokertme-2023.jpg",
+    "parts": [],
+    "sha256": "4e0bb1add8b69c05597544134f52cd58effe93577226bbbd4e7acdc539ca7b76"
+  },
+  {
+    "path": "dist/gozlem/cokertme-2026.jpg",
+    "parts": [],
+    "sha256": "228fca2a116b9d844661ac5dc48524699cd7263c15d91d1b9b55c8e0124ef7d8"
+  },
+  {
+    "path": "dist/gozlem/cokertme.json",
+    "parts": [],
+    "sha256": "8cd30d12b9227fde3025b47847011c44539ce620b88b7d36611cf0070390f797"
+  },
+  {
+    "path": "dist/gozlem/denizli-2020.jpg",
+    "parts": [],
+    "sha256": "f433c95b8b16e90e38d0978fd04428e5738699535d6cfa4ab10b28a4238175cc"
+  },
+  {
+    "path": "dist/gozlem/denizli-2023.jpg",
+    "parts": [],
+    "sha256": "90b16465b534ca3baad110613ffd9d63eba4b16fde5ab1db5ebae71777964655"
+  },
+  {
+    "path": "dist/gozlem/denizli-2026.jpg",
+    "parts": [],
+    "sha256": "4b5b0d3802c540d7e0beac340c4201210feb3bb8f29c22ace0c49105d32d0447"
+  },
+  {
+    "path": "dist/gozlem/denizli.json",
+    "parts": [],
+    "sha256": "a25001aa78bf704ac0ca97239cedf2138569dedf144a622491d4d12dc2034f61"
+  },
+  {
+    "path": "dist/gozlem/edirne-2020.jpg",
+    "parts": [],
+    "sha256": "a5ab708df2e559de660c2ced1b07a2f9fff2337189c8a5abc465a7a2a473908c"
+  },
+  {
+    "path": "dist/gozlem/edirne-2023.jpg",
+    "parts": [],
+    "sha256": "f6762c260e09516d75ddf094000db408c1eb17a94de5391e403a36ad7896a645"
+  },
+  {
+    "path": "dist/gozlem/edirne-2026.jpg",
+    "parts": [],
+    "sha256": "8e1ea28d98406a3c84c66a732e74235da246d12ae3adb9a4cc18e3c13963c295"
+  },
+  {
+    "path": "dist/gozlem/edirne.json",
+    "parts": [],
+    "sha256": "bb86834d318be1a02c98e4f2107b51c408acda7efea0602fc0a7d4fecdbbfcbe"
+  },
+  {
+    "path": "dist/gozlem/gaziantep-2020.jpg",
+    "parts": [],
+    "sha256": "4bb1179f30a29d5151779132e01b8b964c559b0d03bf222c079cbd070a015b40"
+  },
+  {
+    "path": "dist/gozlem/gaziantep-2023.jpg",
+    "parts": [],
+    "sha256": "aa51b5c27c13e4063f23a4d7001f6b362aea25c235d9acfc06590e0cc063beab"
+  },
+  {
+    "path": "dist/gozlem/gaziantep-2026.jpg",
+    "parts": [],
+    "sha256": "722161facbbeb49b4bdea8f0e80e75820439bb7dc3cebded3948e7c2c9e2839a"
+  },
+  {
+    "path": "dist/gozlem/gaziantep.json",
+    "parts": [],
+    "sha256": "61ffc6c27bf116dcff6223fc55aab045c89c9b4680e4c3140d32bed913b84e96"
+  },
+  {
+    "path": "dist/gozlem/istanbul-2020.jpg",
+    "parts": [],
+    "sha256": "8e1d0c9b0cf3e3c942f1b405568a68e885cf7fbb28cd9bec03dfa83f11799e73"
+  },
+  {
+    "path": "dist/gozlem/istanbul-2023.jpg",
+    "parts": [],
+    "sha256": "8399c1f48b51ae0cad3bc29bf638bb500dd0f97b340215eb9504c85a808a098e"
+  },
+  {
+    "path": "dist/gozlem/istanbul-2026.jpg",
+    "parts": [],
+    "sha256": "72c2df1d422b1c1ade6dd9eb945165f3da8bd1243e43e44cc6565fafcade1ab1"
+  },
+  {
+    "path": "dist/gozlem/istanbul.json",
+    "parts": [],
+    "sha256": "534cc16b2838bb0122b2d060653c89aa032cdf4d4ac1df31d92d002c3580c84f"
+  },
+  {
+    "path": "dist/gozlem/manavgat-2020.jpg",
+    "parts": [],
+    "sha256": "7e90e1283856dac76f4a233784cfd245cf4aa7fb73cb1a2d672792d1e910ad34"
+  },
+  {
+    "path": "dist/gozlem/manavgat-2023.jpg",
+    "parts": [],
+    "sha256": "3944a6422aa1970764772bee18421e5d23406ecb84505c0bdac69238a46d5f1c"
+  },
+  {
+    "path": "dist/gozlem/manavgat-2026.jpg",
+    "parts": [],
+    "sha256": "51e7b4de3b6acb443bd1715f2b5e74833b3f531ece5f14a2bd2c10ab41ed0011"
+  },
+  {
+    "path": "dist/gozlem/manavgat.json",
+    "parts": [],
+    "sha256": "35365ea949682d21674a23a26c8be34c3250caa3056b48442d4af0428b71c825"
+  },
+  {
+    "path": "dist/gozlem/rize-2020.jpg",
+    "parts": [],
+    "sha256": "5af4829a0d13c62d990f9b2aebea886be70e7cb06e00c9aa2d63f0721233886e"
+  },
+  {
+    "path": "dist/gozlem/rize-2023.jpg",
+    "parts": [],
+    "sha256": "b0ea8f5aa706cd5a6491819920a3565b8defa7499219fe1fa7a36bde47751559"
+  },
+  {
+    "path": "dist/gozlem/rize-2026.jpg",
+    "parts": [],
+    "sha256": "b7240bba24e91c604313e1b80219aa534e55e166785912906b9e51762696d9d1"
+  },
+  {
+    "path": "dist/gozlem/rize.json",
+    "parts": [],
+    "sha256": "b2b637b3ca915e329e68711c4f47614c04d8cad0e037df9c14f7b5fbc927a59b"
+  },
+  {
+    "path": "dist/gozlem/samsun-2020.jpg",
+    "parts": [],
+    "sha256": "abe164b8fcc6068034365ef5f153e742616f827b088f101519d9df4e098032e5"
+  },
+  {
+    "path": "dist/gozlem/samsun-2023.jpg",
+    "parts": [],
+    "sha256": "cd09c4603b0a59ca2b2cdca06b6b6cb4830be4411a9533efa1388bba43db3cdd"
+  },
+  {
+    "path": "dist/gozlem/samsun-2026.jpg",
+    "parts": [],
+    "sha256": "1924697aeb6e8d2d8d625c5f5d2c8ea453ee6ff00a0d93e1e384067f943706a8"
+  },
+  {
+    "path": "dist/gozlem/samsun.json",
+    "parts": [],
+    "sha256": "2b6a1c634fb540cde8ed84bb653089aa78e6a9dc4326cc297e86c46f2742df0e"
+  },
+  {
+    "path": "dist/gozlem/talas-2020.jpg",
+    "parts": [],
+    "sha256": "960bc61cd707a0531c66bc0b1113fa605cd885ba984a3a11a632d33b371dbbbe"
+  },
+  {
+    "path": "dist/gozlem/talas-2023.jpg",
+    "parts": [],
+    "sha256": "5375f9acec5725d04b4cfc5c348c491e0549e6a9ee460564de3c22e11aedbfe6"
+  },
+  {
+    "path": "dist/gozlem/talas-2026.jpg",
+    "parts": [],
+    "sha256": "0560e81883ac1aa4f8f64a29519ca781b547fbf054bab3d4b80429930f3fc40d"
+  },
+  {
+    "path": "dist/gozlem/talas.json",
+    "parts": [],
+    "sha256": "65f212320af3ece05f5228d42d4cc2edfe1404740583546bf3e28457e312c519"
+  },
+  {
+    "path": "dist/gozlem/van-2020.jpg",
+    "parts": [],
+    "sha256": "f0d5c7d82eeeab0c1d4dd36476a2d45dc341ac828b31cc2a07e03c701bc47536"
+  },
+  {
+    "path": "dist/gozlem/van-2023.jpg",
+    "parts": [],
+    "sha256": "d92c6f941c644f474c15c4d76c43371c7d5ac560f0ef4e0158ec415f09bb18cd"
+  },
+  {
+    "path": "dist/gozlem/van-2026.jpg",
+    "parts": [],
+    "sha256": "63168a472966c307361d20ed87b6dbc2007ba60f67d1601b768b58c4f8f15d4d"
+  },
+  {
+    "path": "dist/gozlem/van.json",
+    "parts": [],
+    "sha256": "5c8cb8223ef296684310b77376c32882527c9e7c7bee4ed082e63fe60f02ac23"
+  },
+  {
+    "path": "dist/harf/bold.woff",
+    "parts": [],
+    "sha256": "d1c1dc04257658348f94cc717f223e34074170d349090aabaa0e8ffd67342939"
+  },
+  {
+    "path": "dist/harf/coord.woff",
+    "parts": [],
+    "sha256": "e4566622e93b83d7d0380df64914a792b195bd52960be0935732647df3d38296"
+  },
+  {
+    "path": "dist/harf/dm-mono-OFL.txt",
+    "parts": [],
+    "sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066"
+  },
+  {
+    "path": "dist/harf/dm-sans-OFL.txt",
+    "parts": [],
+    "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+  },
+  {
+    "path": "dist/harf/fraunces-OFL.txt",
+    "parts": [],
+    "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b"
+  },
+  {
+    "path": "dist/harf/name.woff",
+    "parts": [],
+    "sha256": "d2a3e440595824c5f5e45322a19aa421902f7130f3120f8457df4b3763ee1648"
+  },
+  {
+    "path": "dist/harf/text.woff",
+    "parts": [],
+    "sha256": "a91eb5d9db007f4a518e8b64898a7dde939fa70ddc4d533d42dd37c7d6b5d2ce"
+  },
+  {
+    "path": "dist/index.html",
+    "parts": [],
+    "sha256": "ea201a532cf5a9132ae39d294f61844c10e0c72f750333ecf7cf6a757f6658dc"
+  },
+  {
+    "path": "dist/islik.css",
+    "parts": [],
+    "sha256": "ae14967e84501f5baa19145aa4d3974c04cb255039fdc67a07f58f3bd07f7785"
+  },
+  {
+    "path": "dist/kesfet.css",
+    "parts": [],
+    "sha256": "e3043adf9b6ef619f5f1c48d447d5063d045892c635c882e57ce8ecdc619f022"
+  },
+  {
+    "path": "dist/kesfet.js",
+    "parts": [],
+    "sha256": "97c2c0014d8c5c5e0e16e82007fd707936783b93aa32d6a98390e78a221d33e7"
+  },
+  {
+    "path": "dist/kesit/akbelen.bin",
+    "parts": [
+      "parts/kesit/akbelen.bin/00",
+      "parts/kesit/akbelen.bin/01",
+      "parts/kesit/akbelen.bin/02",
+      "parts/kesit/akbelen.bin/03",
+      "parts/kesit/akbelen.bin/04",
+      "parts/kesit/akbelen.bin/05",
+      "parts/kesit/akbelen.bin/06"
+    ],
+    "sha256": "58b0d8abed5555616d7e4899d2be6346d5ee68da14d2820b5149fec056d660a6"
+  },
+  {
+    "path": "dist/kesit/aksaray.bin",
+    "parts": [
+      "parts/kesit/aksaray.bin/00",
+      "parts/kesit/aksaray.bin/01"
+    ],
+    "sha256": "29b41978ebc4ccb829ffb1c7bf53f6e5834d8b16e52204ba01eecc753c49c475"
+  },
+  {
+    "path": "dist/kesit/bafa.bin",
+    "parts": [
+      "parts/kesit/bafa.bin/00",
+      "parts/kesit/bafa.bin/01",
+      "parts/kesit/bafa.bin/02",
+      "parts/kesit/bafa.bin/03",
+      "parts/kesit/bafa.bin/04"
+    ],
+    "sha256": "4d4daf2f6e6d20c1954deb7acdef2b2ce0cd311e79c670e6fc5e2b35eeab8d12"
+  },
+  {
+    "path": "dist/kesit/cokertme.bin",
+    "parts": [
+      "parts/kesit/cokertme.bin/00",
+      "parts/kesit/cokertme.bin/01",
+      "parts/kesit/cokertme.bin/02",
+      "parts/kesit/cokertme.bin/03",
+      "parts/kesit/cokertme.bin/04"
+    ],
+    "sha256": "5682085c2fb6362a139200b08a1b4fb5e261ac10e55df99050a6e5dc540fbe6c"
+  },
+  {
+    "path": "dist/kesit/denizli.bin",
+    "parts": [
+      "parts/kesit/denizli.bin/00",
+      "parts/kesit/denizli.bin/01"
+    ],
+    "sha256": "05c3da23b749fe80c5bb69f32c709f757cbc8c7ad5178f9f00c0ab5af87fc4cd"
+  },
+  {
+    "path": "dist/kesit/edirne.bin",
+    "parts": [],
+    "sha256": "3bcfec635a2493cfe64171505014e7f560c22d69b934b214be223444abc844ec"
+  },
+  {
+    "path": "dist/kesit/gaziantep.bin",
+    "parts": [
+      "parts/kesit/gaziantep.bin/00",
+      "parts/kesit/gaziantep.bin/01"
+    ],
+    "sha256": "211670f0123d1415f491f2221ede811a03fd5ae328217c6813b7d2dc217ff57a"
+  },
+  {
+    "path": "dist/kesit/istanbul.bin",
+    "parts": [
+      "parts/kesit/istanbul.bin/00",
+      "parts/kesit/istanbul.bin/01"
+    ],
+    "sha256": "36a7d316532ee1f373665bb15dcfb23e8880d3f1a1a81b133a8444d768097df2"
+  },
+  {
+    "path": "dist/kesit/manavgat.bin",
+    "parts": [
+      "parts/kesit/manavgat.bin/00",
+      "parts/kesit/manavgat.bin/01",
+      "parts/kesit/manavgat.bin/02"
+    ],
+    "sha256": "f420bee40859f6df52455b820a8a7b1b306d5f071ff0d4fb4e1f0f5f1467570a"
+  },
+  {
+    "path": "dist/kesit/rize.bin",
+    "parts": [],
+    "sha256": "b3500efa005bdeb9b1298a9391a68c3a0a349ee873e9873229e1b2a16bd7d016"
+  },
+  {
+    "path": "dist/kesit/samsun.bin",
+    "parts": [
+      "parts/kesit/samsun.bin/00",
+      "parts/kesit/samsun.bin/01"
+    ],
+    "sha256": "9eecd307562857b0c08bfe862a084b8d208ff7b5d5ceb2e1ce05180309908247"
+  },
+  {
+    "path": "dist/kesit/talas.bin",
+    "parts": [],
+    "sha256": "3f34aa65784a912528184a38d7a1b08bef5b25fe264bd104054a19d42702e3f4"
+  },
+  {
+    "path": "dist/kesit/van.bin",
+    "parts": [
+      "parts/kesit/van.bin/00",
+      "parts/kesit/van.bin/01"
+    ],
+    "sha256": "3b4efa8fb83a01285a41ffdaf31fcbadbeb73b17363a2deb82ec74f7bd2be95c"
+  },
+  {
+    "path": "dist/kilavuz.html",
+    "parts": [],
+    "sha256": "472657885c2cd2c61b9121b06bb18b99ce6219c822bcd9a6cedd2d4bb5ced936"
+  },
+  {
+    "path": "dist/marka/TerraTrace-koyu-zemin.svg",
+    "parts": [],
+    "sha256": "3bf325afdadb0776e250a9b02e1e2e90ee4a7a0ce9d252c881c948b1f246472c"
+  },
+  {
+    "path": "dist/marka/TerraTrace.svg",
+    "parts": [],
+    "sha256": "35d1cd515e2c78a385128059367d45ad8c91fb7c8b3d27229869ce01906aa871"
+  },
+  {
+    "path": "dist/marka/apple-touch-icon.png",
+    "parts": [],
+    "sha256": "2edad5c7a186c16704b742e3c8afcd020ebf7f4e59c4491543cd3a68805e6428"
+  },
+  {
+    "path": "dist/marka/favicon.png",
+    "parts": [],
+    "sha256": "574c5b6a51c8fee085f6a19813e4392bf3a9748f0f1b8be30e5ae5191e1cac29"
+  },
+  {
+    "path": "dist/marka/favicon.svg",
+    "parts": [],
+    "sha256": "b7377ddae340f4b8662b6ded30e9c6d8163b00fcfb1893b9745670e196cd0645"
+  },
+  {
+    "path": "dist/marka/paylasim.png",
+    "parts": [],
+    "sha256": "fd7b1e5c667085785b9fc7b69046a099962759f1cc5efe7f2829a22ecd7764f6"
+  },
+  {
+    "path": "dist/marka/simge.svg",
+    "parts": [],
+    "sha256": "d94376f3cf5df6a8e17c3571c15f696b6b9d89127ff15d3624048aa9e3b7338e"
+  },
+  {
+    "path": "dist/okuma.css",
+    "parts": [],
+    "sha256": "ac8ab34c5c17e8bb71c1493cbff2569e43281b2627e7ed8a0e2e27ccb18c2646"
+  },
+  {
+    "path": "dist/ornek/akbelen.geojson",
+    "parts": [],
+    "sha256": "8c42fdb27112ad1d342e9a6136768a90a9f0ba5b37297e0f99e0b68b5e41730b"
+  },
+  {
+    "path": "dist/ornek/akbelen.pdf",
+    "parts": [],
+    "sha256": "84cd0bf3f702ce1edbc909ea2fa67e1c91491a758f6e2e61b4241bd60694e554"
+  },
+  {
+    "path": "dist/ortak.css",
+    "parts": [],
+    "sha256": "3300fb5c386f6fcbf9c7fbeb5b75cc1d78ba077f975cb791b3420888456cd94d"
+  },
+  {
+    "path": "dist/rapor/Arsiv52.txt",
+    "parts": [],
+    "sha256": "7fd94c2263852efff3c50c64dc5b47e5191006c1dfb42b8e250a846bf00bd7d4"
+  },
+  {
+    "path": "dist/rapor/Bafa.txt",
+    "parts": [],
+    "sha256": "d3e63eb80583e885b4567d90708f3101946af755f422d75b0fa71998213ba3f9"
+  },
+  {
+    "path": "dist/rapor/Bolge_Guveni.txt",
+    "parts": [],
+    "sha256": "aa46430dd2b2b1b58964fa989a7b4ee1fc9e630aabf188b02d7ffc81c285e1c9"
+  },
+  {
+    "path": "dist/rapor/Cevre56.txt",
+    "parts": [],
+    "sha256": "f44351182632b631d29b4e0adcfe7825aa13f1689ac114d5a1974f6291e5228f"
+  },
+  {
+    "path": "dist/rapor/Degisim_Testi.txt",
+    "parts": [],
+    "sha256": "9e1ff795295fa680c05ab45df4c394d374ee2e433d7bc9e0864203f55c1b8dd6"
+  },
+  {
+    "path": "dist/rapor/Iz52.txt",
+    "parts": [],
+    "sha256": "ff77ac19c9617936551bab7a0590b208c460d6ffb284e0524e0e15614156a4b4"
+  },
+  {
+    "path": "dist/rapor/Legacy41.txt",
+    "parts": [],
+    "sha256": "39955a7da87e6ac5ecb4b773a78886fdd081d2fb36e14a0d921ac30c6f601501"
+  },
+  {
+    "path": "dist/rapor/Legacy42.txt",
+    "parts": [],
+    "sha256": "7e44905503f119c4b0a6a9e94601eb238835aa4cd32733b077dae9e8a742e9e2"
+  },
+  {
+    "path": "dist/rapor/Legacy43.txt",
+    "parts": [],
+    "sha256": "bd8d52f0699145771eea3537c80f2b2d7a9614fd84242c9051fb1d8d984741f2"
+  },
+  {
+    "path": "dist/rapor/Legacy44.txt",
+    "parts": [
+      "parts/rapor/Legacy44.txt/00",
+      "parts/rapor/Legacy44.txt/01",
+      "parts/rapor/Legacy44.txt/02",
+      "parts/rapor/Legacy44.txt/03",
+      "parts/rapor/Legacy44.txt/04"
+    ],
+    "sha256": "409f712bb0295a750c5e627c362da36706d89827fb7815701b170fb7be98d6e8"
+  },
+  {
+    "path": "dist/rapor/Legacy45.txt",
+    "parts": [
+      "parts/rapor/Legacy45.txt/00",
+      "parts/rapor/Legacy45.txt/01"
+    ],
+    "sha256": "16c59cbcb3bc821629c10cb6cb5abb83510314bcf9406b8782d1a99cf45abb4d"
+  },
+  {
+    "path": "dist/rapor/Legacy49.txt",
+    "parts": [],
+    "sha256": "6d6bb9e109be7eea9bec3e4272f9662f6d45ab1a66763746018503641ada4582"
+  },
+  {
+    "path": "dist/rapor/Legacy50.txt",
+    "parts": [],
+    "sha256": "7968d445ce459517dab72617b2b4034c25e331a7bd55e63ac4cefa0a9e45a9c2"
+  },
+  {
+    "path": "dist/rapor/Maden.txt",
+    "parts": [],
+    "sha256": "ad9bbff82f201ff8608841fb0c3ecf486becca89b0e25ee5959bf11296318799"
+  },
+  {
+    "path": "dist/rapor/Radar52.txt",
+    "parts": [
+      "parts/rapor/Radar52.txt/00",
+      "parts/rapor/Radar52.txt/01",
+      "parts/rapor/Radar52.txt/02",
+      "parts/rapor/Radar52.txt/03",
+      "parts/rapor/Radar52.txt/04",
+      "parts/rapor/Radar52.txt/05",
+      "parts/rapor/Radar52.txt/06"
+    ],
+    "sha256": "673326f6fb9ce80970e2cde0baefa4f1fb39260923f1d46e383fd1cb73d89de7"
+  },
+  {
+    "path": "dist/rapor/Test52.txt",
+    "parts": [],
+    "sha256": "ca9d4d05bec12753587a410330bf4440f677d62df9a77a79add4815b5778be29"
+  },
+  {
+    "path": "dist/rapor/Test53.txt",
+    "parts": [],
+    "sha256": "5f7ba831e923ccb02ae48c1b52b0ae7c353226a554db16a53c538d909faa4cac"
+  },
+  {
+    "path": "dist/rapor/Test54.txt",
+    "parts": [],
+    "sha256": "ef50a4631cb2176f3d271b36268791ff0cbdf2629576512de3c82e0f16cdc77c"
+  },
+  {
+    "path": "dist/rapor/Test55.txt",
+    "parts": [],
+    "sha256": "f3f81659768a57d3f5036995d15a1120c45b67fd7b913e1395665841d8aa199d"
+  },
+  {
+    "path": "dist/sade.svg",
+    "parts": [],
+    "sha256": "b7377ddae340f4b8662b6ded30e9c6d8163b00fcfb1893b9745670e196cd0645"
+  },
+  {
+    "path": "dist/sinirlar.html",
+    "parts": [],
+    "sha256": "b7f460f32395804a441f9819591a548bcbd7cd80c289a4c81e3393f3ea57f840"
+  },
+  {
+    "path": "dist/tema.js",
+    "parts": [],
+    "sha256": "fe9c90032ecf5f72b8d8ffdfe1e4988dc115253e8f5afe58b53b34ef3db57407"
+  },
+  {
+    "path": "dist/veri/degisim.json",
+    "parts": [],
+    "sha256": "9b8236c8098ebae43c09847cad15971e00cc0c2ce73a58d70a3f9c78daa89ba6"
+  },
+  {
+    "path": "dist/veri/gozlemler.csv",
+    "parts": [],
+    "sha256": "6cc94f718ed68f631fca3908da350892e70e6e33625b8ca8087de61834ac8df1"
+  },
+  {
+    "path": "dist/yerler.js",
+    "parts": [],
+    "sha256": "2eb736e452327b96d181e58228ab9a4d309b9681ae5ce2bd821c7f5d77f0d549"
+  },
+  {
+    "path": "dist/yontem.html",
+    "parts": [],
+    "sha256": "7b9a192349bf1ca11dd1645d42ba0935c84c3e408f8ea0b5a26acdbacef11ca5"
+  }
+]

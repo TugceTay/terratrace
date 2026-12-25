@@ -1,0 +1,55 @@
+@media screen{
+ html:root:has(.tt-cep),html:root body:is(.tt-atlas,.tt-cep){
+  --ink:var(--ink2);--mut:var(--quiet);--green:var(--blue);--pine:var(--blue);--line:var(--rule);--border:var(--rule);--wash:var(--panel);
+  background:var(--paper);color:var(--ink2);font-family:var(--sans);accent-color:var(--blue)
+ }
+ html body:is(.tt-cep,.tt-atlas)>header{color:var(--ink2)!important;background:var(--paper)!important;border-bottom:1px solid var(--rule)!important;box-shadow:none!important}
+ html body:is(.tt-cep,.tt-atlas) :is(button,select,dialog,article,section,aside,details,.picture,.card,.pane,.seg,.stamp,.cap,#player40,#timeline,#maptools,.bar,.country,#summary40>div,#links51,.tag40,#area40,#where,.r40,#banner41,.stat,.box,.info,.sheet,.tab){border-radius:2px!important;box-shadow:none!important}
+ html:root body:is(.tt-cep,.tt-atlas) select{appearance:none;padding-right:30px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23747a8d' stroke-width='1.75'%3E%3Cpath d='m4 7 6 6 6-6'/%3E%3C/svg%3E")!important;background-position:right 8px center!important;background-repeat:no-repeat!important;background-size:16px!important}
+ html:root body:is(.tt-cep,.tt-atlas) :is(select,button,input){font-family:var(--sans)}
+ html body.tt-cep{font:400 1rem/1.5 var(--sans)}
+ html body.tt-cep header>div>span{font:400 .875rem var(--mono);color:var(--quiet)}
+ html body.tt-cep label{font-weight:600;font-size:.875rem;color:var(--quiet)}
+ html body.tt-cep select,html body.tt-cep :is(.map,.stats,details){background:transparent!important;color:var(--ink2)!important;border-color:var(--rule)!important}
+ html body.tt-cep :is(.map,.stats){border:0;border-block:1px solid var(--ink2);padding:20px 0}
+ html body.tt-cep .layout{gap:clamp(18px,4vw,60px)}
+ html body.tt-cep .stats{padding-top:20px}
+ html body.tt-cep h1,html body.tt-cep h2{font:400 clamp(1.5rem,2.3vw,2rem)/1.12 var(--serif);letter-spacing:-.04em}
+ html body.tt-cep h2#metric{font:600 1.07rem var(--sans);letter-spacing:-.01em}
+ html body.tt-cep :is(.mapTitle strong,.coverage b,dd){font-family:var(--mono);font-weight:400;letter-spacing:-.04em}
+ html body.tt-cep :is(#where,p,footer,#legend){color:var(--quiet)}
+ html body.tt-cep p{font-size:1rem}
+ html body.tt-cep .picture{background:var(--panel)!important}
+ html body.tt-cep #fill{background:var(--blue)!important}
+ html body.tt-cep .bar{height:5px;background:var(--rule)}
+ html body.tt-cep #fraction{color:var(--blue)}
+ html body.tt-cep main button,html body.tt-atlas :is(button.primary,#new){background:var(--cta)!important;border-color:var(--cta)!important;color:var(--oncta)!important}
+ html body.tt-cep main button:hover,html body.tt-atlas :is(button.primary,#new):hover{background:var(--ink2)!important;color:var(--paper)!important}
+ html body.tt-cep details{border-width:0 0 1px;padding:0}
+ html body.tt-cep #controls select{font-size:1rem}
+ html body.tt-atlas :is(.brand small,.country,.cap i){display:none!important}
+ html body.tt-atlas :is(.cap,.card,.pane,.seg,#timeline,aside,#player40,#summary40>div,#links51){border-color:var(--rule)!important}
+ html body.tt-atlas #name,html body.tt-atlas #pick40 span:first-of-type{font:400 clamp(1.35rem,2.35vw,2.2rem)/1.16 var(--serif);letter-spacing:-.047em}
+ html body.tt-atlas :is(#pick40,#place){color:var(--ink2)!important}
+ html body.tt-atlas .end>button:not(.primary):not(#save):not(#out40){border-color:transparent!important;background:transparent!important;color:var(--ink2)!important}
+ html body.tt-atlas .end>button:not(.primary):not(#save):not(#out40):hover{color:var(--blue)!important}
+ html body.tt-atlas .seg{background:var(--panel)!important;border:1px solid var(--rule)}
+ html body.tt-atlas .seg button[aria-pressed=true]{color:var(--paper)!important;background:var(--ink2)!important;box-shadow:none!important}
+ html body.tt-atlas :is(.cap,#timeline,#links51,#player40){background:var(--paper)!important;color:var(--ink2)!important}
+ html body.tt-atlas .cap{border-bottom:1px solid var(--rule)}
+ html body.tt-atlas .cap :is(button,select){font-family:var(--mono);font-weight:400;background-color:var(--panel);color:var(--ink2)}
+ html body.tt-atlas main :is(button,select){font-size:.875rem}
+ html body.tt-atlas :is(#control,#settings34,.top,#legend40){column-gap:10px}
+ html body.tt-atlas .stamp{font-family:var(--mono);font-weight:400;font-size:.75rem}
+ html body.tt-atlas #maptools{border:1px solid var(--rule)}
+ html body.tt-atlas #links51 button{border:0;border-bottom:1px solid var(--rule);background:transparent}
+ html body.tt-atlas :is(.top,.head40) {margin-block:16px}
+ html body.tt-atlas #scope40{font-size:.875rem}
+}
+@media screen and (max-width:760px){
+ html body.tt-cep :is(.stats,.map){padding:14px 0}
+ html body.tt-cep header>div>span{font-size:.813rem}
+ html body.tt-atlas #name,html body.tt-atlas #pick40 span:first-of-type{font-size:1.25rem}
+ html body.tt-atlas #legend button{font-size:.8125rem}
+ html body.tt-atlas #modes button{font-size:.8125rem}
+}

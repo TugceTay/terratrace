@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TerraTrace · Keşfet</title>
+<script>
+ const target = new URL('/', location.href);
+ const query = new URLSearchParams(location.search);
+ for (const field of ['alan', 'ilk', 'son', 'sinif', 'tema']) {
+   if (query.has(field)) target.searchParams.set(field, query.get(field));
+ }
+ target.searchParams.set('katman', 'degisim');
+ if (!/^[1-6]$/.test(query.get('sinif'))) target.searchParams.set('sinif', '1');
+ location.replace(target.href);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/?katman=degisim"></noscript>
+</head><body><a href="/?katman=degisim">Keşfet’te değişim haritasını aç</a></body></html>

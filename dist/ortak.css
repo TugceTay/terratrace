@@ -1,0 +1,63 @@
+@font-face{font-family:'DM Sans';src:url(/harf/text.woff) format('woff');font-weight:400 550;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(/harf/bold.woff) format('woff');font-weight:600 900;font-display:swap}
+@font-face{font-family:'Fraunces';src:url(/harf/name.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'DM Mono';src:url(/harf/coord.woff) format('woff');font-weight:400;font-display:swap}
+:root{--sans:'DM Sans',Arial,sans-serif;--serif:Fraunces,Georgia,serif;--mono:'DM Mono',monospace;--paper:#f8f8f5;--ink2:#16171a;--blue:#243fe7;--quiet:#585960;--rule:#cecfcc;--panel:#efefec;--cta:#243fe7;--oncta:#fff}
+@media screen{
+ html[data-ao-theme=dark]{
+  --paper:#1b181e;--panel:#26222a;--raised:#332e38;--rule:#4d4550;--edge-dark:#847884;
+  --ink2:#fff5e9;--quiet:#c6bbc1;--copper:#ffa477;--sand:#ffce91;--slate:#b3c6e0;
+  --cta:#ff9267;--oncta:#271811;--blue:var(--copper);
+  --picked:#4c302b;--hover:#40353b;--fine-ink:#e1d6d5;
+  color-scheme:dark;scrollbar-color:var(--edge-dark) var(--paper)
+ }
+ html body #ao-theme-switch.ao-theme-switch{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-width:44px;padding:0;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0;color:var(--ink2)!important;cursor:pointer;flex:none}
+ html body #ao-theme-switch.ao-theme-switch:hover,html body #ao-theme-switch.ao-theme-switch .ao-sun{color:var(--blue)!important}
+ html body #ao-theme-switch span,html[data-ao-theme=light] .ao-sun,html[data-ao-theme=dark] .ao-moon{display:none!important}
+ html body #ao-theme-switch.ao-theme-switch svg{width:21px;height:21px;stroke-width:1.7}
+ html body :focus-visible{outline:2px solid var(--blue)!important;outline-offset:3px}
+ html body ::selection{background:var(--blue)!important;color:var(--paper)!important}
+}
+
+html body a.ttlock{display:inline-flex;align-items:center;vertical-align:middle;flex:none;min-height:42px;width:142px;padding:0;border:0;background:none;color:var(--ink2,#16171a)!important;text-decoration:none;line-height:1}
+html body a.ttlock svg.tt-letters{display:block!important;width:100%!important;height:auto!important;aspect-ratio:1416/328;color:inherit!important}
+html body a.ttlock:is(:hover,:focus-visible){color:var(--blue,#243fe7)!important}
+@media print{html body a.ttlock{min-height:0;width:32mm;color:#16171a!important}}
+
+
+@media screen {
+  .tt-profiles, .tt-actions {display:inline-flex; align-items:center; flex:none; vertical-align:middle}
+  html:root body .tt-profiles a[href] {
+    display:inline-flex; align-items:center; justify-content:center;
+    box-sizing:border-box; width:36px; height:40px; padding:0; margin:0;
+    border:0; background:none; color:var(--ink2); text-decoration:none;
+  }
+  html:root body .tt-profiles a[href]:hover {color:var(--blue); opacity:.8}
+  .tt-profiles svg {display:block; flex:none; stroke:none}
+  html[data-ao-theme=dark] .tt-profiles {--tt-ink:#a3baff}
+  .tt-profiles svg[fill="currentColor"] {color:var(--ink2)}
+}
+@media print {.tt-profiles {display:none!important}}
+@media screen {
+  @media (min-width:761px) and (max-width:940px) {
+    .kesfet .mast nav {position:static; transform:none; gap:clamp(16px,2.5vw,24px)}
+  }
+  @media (max-width:760px) {
+    .kesfet footer>span[lang] {order:3; width:100%}
+  }
+
+  body:is(.tt-yontem,.tt-kilavuz) nav .tt-actions {margin-inline-start:auto}
+  body:is(.tt-yontem,.tt-kilavuz) nav .tt-actions button {margin:0}
+  @media (min-width:76rem) {
+    body:is(.tt-yontem,.tt-kilavuz) nav .tt-actions {margin:1.35rem 0 0 -.5rem}
+  }
+  @media (max-width:42rem) {
+    html body:is(.tt-yontem,.tt-kilavuz) nav {grid-template-columns:repeat(3,1fr) 68px}
+    html body.tt-kilavuz nav {grid-template-columns:repeat(2,1fr) 68px}
+    body:is(.tt-yontem,.tt-kilavuz) nav .tt-actions {grid-area:1/-2/3/-1; flex-direction:column}
+    html:root body:is(.tt-yontem,.tt-kilavuz) nav .tt-profiles a[href] {width:34px}
+  }
+  body:is(.tt-yontem,.tt-kilavuz,.tt-sinirlar) .tt-bottom {display:flex; justify-content:flex-end; margin-top:.75rem}
+  body.tt-sinirlar .tt-actions {flex:none}
+  .tt-404 .tt-row {display:flex; align-items:center; justify-content:space-between}
+}

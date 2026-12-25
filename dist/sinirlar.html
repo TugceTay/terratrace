@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TerraTrace · Kapsam ve güvenilirlik</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f4ee;margin:0;color:#183d38;font:16px/1.6 "Segoe UI",Arial,sans-serif}header{background:#0c403b;color:#fff}main,header>div{width:min(94%,880px);margin:auto}header>div{padding:40px 8px 36px}header b{font-size:13px;letter-spacing:.12em;color:#cedfd0}h1{font-size:clamp(30px,5vw,48px);line-height:1.12;letter-spacing:-.045em;margin:14px 0 18px}header p{max-width:680px;margin:0;color:#eef4ef}h2,h3{line-height:1.25;letter-spacing:-.02em;color:#104840}h2{margin:0 0 14px;font-size:1.5em}h3{font-size:1.13em;margin-top:24px}p{margin:10px 0}section{background:white;border:1px solid #d7e1d8;padding:clamp(18px,3vw,34px);border-radius:14px;margin:20px 0}dl{margin:0}dt{font-weight:bold}dd{margin:0 0 16px}li+li{margin-top:10px}ul{padding-left:20px}.key{display:grid;grid-template-columns:repeat(3,1fr);padding:15px 0 0;gap:14px}.key b{display:block;color:#074f46;font-size:clamp(24px,5vw,36px);line-height:1.32}.key div{border-bottom:3px solid #7faa91;padding:6px 3px 14px;font-size:.94em}aside{border-left:4px solid #b46620;padding:14px 18px;background:#fff3e0;color:#53340b;margin-top:18px}table{font-size:.94em;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #cad7d3;padding:10px 5px}th:first-child,td:first-child{text-align:left}thead{background:#dfece4}footer{padding:0 3px 38px;font-size:.9rem}small{display:block;margin-top:12px;color:#456259}a{color:#0a524a}
+@media(max-width:540px){body{font-size:15px}.key{font-size:.88em;gap:8px}.key div{line-height:1.35}table{font-size:.86em}th,td{padding:9px 3px}}
+@media print{@page{size:A4;margin:14mm}body{background:white;font-size:10pt}header,header p,header b{color:#173d38}header>div{padding:0}h1{font-size:26pt}section{padding:12px;margin:12px 0}section,aside,table,dd{break-inside:avoid}h2,h3,dt{break-after:avoid}}
+
+@media screen{
+ .ao-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+ .ao-top b{line-height:1.55}
+ .ao-top .ao-theme-switch{flex:none}
+ html[data-ao-theme="dark"]{color-scheme:dark}
+ html[data-ao-theme="dark"] body{color:var(--ink2);background:var(--paper)}
+ html[data-ao-theme="dark"] header{background:var(--panel);border-bottom:1px solid var(--rule)}
+ html[data-ao-theme="dark"] :is(header b,.key b,a){color:var(--cta)}
+ html[data-ao-theme="dark"] header p{color:var(--fine-ink)}
+ html[data-ao-theme="dark"] :is(h2,h3){color:var(--ink2)}
+ html[data-ao-theme="dark"] section{background:var(--panel);border-color:var(--rule)}
+ html[data-ao-theme="dark"] :is(.key,small,footer){color:var(--quiet)}
+ html[data-ao-theme="dark"] .key div{border-color:var(--copper)}
+ html[data-ao-theme="dark"] :is(th,td){border-color:var(--rule)}
+ html[data-ao-theme="dark"] thead{color:var(--fine-ink);background:var(--raised)}
+ html[data-ao-theme="dark"] li::marker{color:var(--cta)}
+ html[data-ao-theme="dark"] aside{background:#352a21;color:#ffdcbb;border-left-color:var(--sand)}
+ html[data-ao-theme="dark"] :focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+}
+</style><meta name="theme-color" content="#103f3b"><style id="ao-theme-style">@media screen{
+ html[data-ao-theme="dark"]{color-scheme:dark;scrollbar-color:var(--edge-dark) var(--paper)}
+ html[data-ao-theme="dark"] ::selection{background:var(--cta);color:var(--oncta)}
+ #ao-theme-switch.ao-theme-switch{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;gap:8px;min-height:44px;min-width:44px;height:44px;padding:0 13px;cursor:pointer;font-family:inherit;font-weight:750;font-size:13px;line-height:1.25;letter-spacing:normal;white-space:nowrap;border:1px solid #b3cdc2;border-radius:11px;color:#10483f;background:#eef7f3;box-shadow:none;text-transform:none;vertical-align:middle}
+ #ao-theme-switch.ao-theme-switch:hover{background:#dcefe7;border-color:#6c9b8e}
+ html[data-ao-theme="dark"] #ao-theme-switch.ao-theme-switch{color:var(--ink2);background:var(--raised);border-color:var(--edge-dark)}
+ html[data-ao-theme="dark"] #ao-theme-switch.ao-theme-switch:hover{background:var(--hover);border-color:var(--copper)}
+ #ao-theme-switch.ao-theme-switch:focus-visible{outline:3px solid #eda962;outline-offset:3px;box-shadow:0 0 0 2px #16322f}
+ #ao-theme-switch.ao-theme-switch svg{display:block;width:19px;height:19px;min-width:19px;flex:none;stroke:currentColor;fill:none;margin:0;padding:0}
+ #ao-theme-switch .ao-sun{color:#ffbf83}
+ html[data-ao-theme="light"] #ao-theme-switch .ao-sun,html[data-ao-theme="dark"] #ao-theme-switch .ao-moon{display:none}
+ #ao-theme-switch.ao-theme-switch span{margin:0;padding:0;font:inherit;color:inherit;background:none;letter-spacing:inherit;white-space:nowrap;border:0}
+}
+@media screen and (max-width:600px){
+ #ao-theme-switch.ao-theme-switch span{display:none}
+ #ao-theme-switch.ao-theme-switch{padding:0;width:44px}
+}
+@media print{html{color-scheme:light}#ao-theme-switch.ao-theme-switch{display:none!important}}
+</style><script id="ao-theme-bootstrap">(()=>{
+ 'use strict';
+ const doc=document, root=doc.documentElement, key='terratrace-v60-theme';
+ const meta=doc.querySelector('meta[name="theme-color"]'), initial=meta?.dataset.aoLight||meta?.getAttribute('content')||'#103f3b';
+ if(meta)meta.dataset.aoLight=initial;
+ const query=new URL(location.href).searchParams.get('tema');
+ const valid=t=>t==='dark'||t==='light';
+ let choice=null, ctl, bridge;
+ try{ choice=localStorage.getItem(key) }catch{}
+ function set(t){
+   const dark=t==='dark';
+   root.dataset.aoTheme=t;
+   if(meta)meta.content=dark?'#1b181e':'#f8f8f5';
+   if(ctl){
+     ctl.title=dark?'Açık moda geç':'Koyu moda geç';
+     ctl.setAttribute('aria-label',ctl.title);
+     ctl.querySelector('span').textContent=dark?'Açık mod':'Koyu mod';
+   }
+   if(bridge)bridge(t);
+ }
+ function save(t){try{localStorage.setItem(key,t)}catch{}}
+ const reload=performance.getEntriesByType?.('navigation')?.[0]?.type==='reload';
+ const preferred=valid(query)&&!(reload&&valid(choice))?query:choice;
+ set(valid(preferred)?preferred:'light');
+ if(valid(query))save(root.dataset.aoTheme);
+ window.addEventListener('storage',e=>{if(e.key===key && valid(e.newValue)) set(e.newValue)});
+ 
+ doc.addEventListener('DOMContentLoaded',()=>{
+   ctl=doc.getElementById('ao-theme-switch');
+   set(root.dataset.aoTheme);
+   if(!ctl)return;
+   ctl.addEventListener('click',()=>{
+      const t=root.dataset.aoTheme==='dark'?'light':'dark';
+      set(t);save(t);
+      try{
+       const url=new URL(location.href);
+       if(url.searchParams.has('tema')){url.searchParams.set('tema',t);history.replaceState(history.state,'',url)}
+      }catch{}
+   });
+   function link(e){
+     const a=e.target.closest?.('a[href]');
+     if(!a||a.hasAttribute('download')||a.getAttribute('href').startsWith('#'))return;
+     try{
+       const url=new URL(a.href);
+       if(url.protocol!==location.protocol||url.origin!==location.origin)return;
+       if(!/(?:\/|\.html|\/(?:kilavuz|kabul|yontem|alan))$/i.test(url.pathname))return;
+       if(url.protocol!=='file:'){
+         try{if(localStorage.getItem(key)===root.dataset.aoTheme||!localStorage.getItem(key)&&root.dataset.aoTheme==='light')return}catch{}
+       }
+       url.searchParams.set('tema',root.dataset.aoTheme);a.href=url.href;
+     }catch{}
+   }
+   doc.addEventListener('click',link,true);doc.addEventListener('auxclick',link,true);
+ },{once:true});
+ window.addEventListener('pageshow',e=>{
+   if(e.persisted){try{const stored=localStorage.getItem(key);if(valid(stored))set(stored)}catch{}}
+ });
+})();
+</script>
+<meta property="og:site_name" content="TerraTrace"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="website"><meta property="og:title" content="TerraTrace · Uydu verileriyle arazi değişim atlası"><meta property="og:description" content="TerraTrace verilerinin kapsadığı alanları, sınıflandırma belirsizliğini ve gelecek senaryolarının sınırlarını inceleyin."><link rel="icon" type="image/svg+xml" href="/sade.svg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><meta property="og:image" content="/gozlem/cokertme-2026.jpg"><meta property="og:image:width" content="353"><meta property="og:image:height" content="289"><meta property="og:image:alt" content="Muğla, Çökertme kıyısı · Ağustos 2026 uydu görüntüsü"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="/gozlem/cokertme-2026.jpg"><link rel="stylesheet" href="/ortak.css"><link rel="stylesheet" href="/okuma.css"><meta name="author" content="Tuğçe Tay"><link rel="author" href="https://tugcetay.tr/">
+<!-- GitHub mark, Primer Octicons
+MIT License
+
+Copyright (c) 2026 GitHub Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.-->
+</head><body class="tt-sinirlar">
+<header><div><div class="ao-top"><b><a class="ttlock" href="/" aria-label="TerraTrace ana sayfası"><svg class="tt-letters" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1416 328" width="142" height="33" focusable="false" aria-hidden="true"><title>TerraTrace</title><g fill="currentColor" stroke="none"><g transform="translate(1 3) scale(.43)"><path fill-rule="evenodd" d="M346 0 692 241 346 425 0 241ZM90 245C229 104 463 104 602 245Q346 430 90 245Z"/><circle fill="#d5fa00" cx="346" cy="238" r="98"/><circle fill="#030303" cx="346" cy="238" r="44"/><path d="M0 272 336 445V548L241 502V747L111 666V443L0 386ZM692 272 356 445V548L451 502V747L581 666V443L692 386Z"/></g><g fill-rule="evenodd" transform="translate(348 81)"><path transform="translate(0 0)" d="M14 0H157L134 34H99V165H60V34H0Z"/><path transform="translate(123 37)" d="M125 75H38C44 100 76 105 94 83L122 99C111 119 90 129 65 129 27 129 0 102 0 65 0 28 27 0 64 0 103 0 128 28 125 75ZM38 50H89C83 24 45 24 38 50Z"/><path transform="translate(252 37)" d="M0 2H36V18Q50 -2 78 0L77 35C52 32 37 40 37 64V127H0Z"/><path transform="translate(338 37)" d="M0 2H36V18Q50 -2 78 0L77 35C52 32 37 40 37 64V127H0Z"/><path transform="translate(419 37)" d="M14 7C63 -12 115 5 115 51V127H78V115C56 139 -3 134 -3 89 -3 53 33 39 78 51 78 28 49 24 15 38ZM78 75C56 68 33 72 33 87 33 110 82 106 78 75Z"/><path transform="translate(517 0)" d="M13 1H149L126 34H88V165H50V34H0Z"/><path transform="translate(641 37)" d="M0 2H36V18Q50 -2 78 0L77 35C52 32 37 40 37 64V127H0Z"/><path transform="translate(716 37)" d="M14 7C63 -12 115 5 115 51V127H78V115C56 139 -3 134 -3 89 -3 53 33 39 78 51 78 28 49 24 15 38ZM78 75C56 68 33 72 33 87 33 110 82 106 78 75Z"/><path transform="translate(839 37)" d="M107 20 85 45C71 24 37 34 37 65S71 106 85 85L107 109C68 151 0 124 0 65S69 -20 107 20Z"/><path transform="translate(942 37)" d="M125 75H38C44 100 76 105 94 83L122 99C111 119 90 129 65 129 27 129 0 102 0 65 0 28 27 0 64 0 103 0 128 28 125 75ZM38 50H89C83 24 45 24 38 50Z"/></g></g></svg></a>　23 ARALIK 2026</b><div class="tt-actions"><div class="tt-profiles">
+  <a href="https://github.com/TugceTay" aria-label="Tuğçe Tay · GitHub" title="GitHub · Tuğçe Tay" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path id="tt-github" d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg></a>
+  <a href="https://tugcetay.tr/" aria-label="Tuğçe Tay · Kişisel site" title="tugcetay.tr" target="_blank" rel="noopener noreferrer"><svg width="31" height="24" viewBox="68 206 1100 840" aria-hidden="true"><g id="tt-monogram"><path id="ttw-ink" fill="var(--tt-ink,#2049A1)" fill-rule="evenodd" d="M182 557 C222 465 326 399 433 399 C556 399 597 464 740 464 C834 464 928.5 426 928.5 370 C928.5 317 835 312 791.5 362
+      C814 302 886 265 958 283 C1010 296 1056 343 1054 402 C1051.5 473 957.5 513.5 841.4 513.5 C816 580 782 688 775.5 786 C766 931 864 904 921 840 C900 899 832 973.5 740 974 C657 975 610 930 621 853 C632 759 703 683 721.5 607 C740 529 688 492 628 492
+      C567 492 522 537 522 614 C522 656 509 715 487 818 C467 921 375 991 269 957 C331 926 356 833 384 746 L463 493.5 C355 463 260 466 182 557
+      M243 489 C320 423 411 408 520 438 C584 456 644 482 737 475.5 C658 487.5 596 474.8 517 452 C413 422 321 431 243 489Z
+      M799 490.5 C872 484 934 454 958.5 411 C940 466 872 493 799 490.5Z
+      M945 332 C994 351 1028 410 950.5 463 C1002 418 990 359 945 332Z"/>
+<path class="ttw-cap" fill="#5087F1" d="M791.5 362 C814 302 886 265 958 283 C1010 296 1056 343 1054 402 C1042 347 970 309.5 899 309.5 C851 309.5 810 330 791.5 362Z"/>
+<path class="ttw-drop1" fill="#5087F1" d="M824 291.5 C798 286 783 296 790.5 305 C793 308 798 308 801 304 C807 296 814 292 824 291.5Z"/>
+<path class="ttw-drop2" fill="var(--tt-ink,#2049A1)" d="M789.5 322 C774 323 756 331 758 342 C759 349 768.5 348 771 340 C774 330 781 325 789.5 322Z"/>
+<path class="ttw-unfold" fill="var(--tt-ink,#2049A1)" d="M522 600 C516 693 596 725 611.6 895 C581 834 526.5 806 520 704 Q519 688 516 672 Z"/>
+<g transform="translate(625.3 603)">
+    <circle class="ttw-dot" r="30.6" fill="#FF571C"/>
+    <path class="ttw-rays" fill="none" stroke="#FF571C" stroke-width="7.5" stroke-linecap="round" d="M0-41V-56 M28.991-28.991L39.598-39.598 M41 0H56 M28.991 28.991L39.598 39.598 M0 41V56 M-28.991 28.991L-39.598 39.598 M-41 0H-56 M-28.991-28.991L-39.598-39.598"/>
+  </g></g></svg></a>
+</div><button type="button" id="ao-theme-switch" class="ao-theme-switch" title="Açık moda geç" aria-label="Açık moda geç"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><g class="ao-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.4 1.4m11.34 11.34 1.4 1.4M4.93 19.07l1.4-1.4M17.67 6.33l1.4-1.4"/></g><path class="ao-moon" d="M20.6 13.9a8.7 8.7 0 0 1-10.5-10.5A8.8 8.8 0 1 0 20.6 13.9Z"/></svg><span>Açık mod</span></button></div></div><h1>Kapsam ve güvenilirlik</h1>
+<p>Web atlasında 13 hazır alana ait kayıtlar yer alır. Sınırını bu alanların içinde çizebilirsin. Yeni uydu görüntüsü sorgulanmaz. Buradaki test sonuçları atlasın bilgisayarda çalışan yerel uygulamasına aittir.</p></div></header>
+<main>
+<div class="key"><div><b>13</b>hazır kesit</div><div><b>117</b>kesit ve tarih kaydı</div><div><b>101</b>farklı Sentinel-2 ürünü</div></div>
+<section><h2>Hangi veriler doğrulandı?</h2>
+<p>2018–2026 döneminde her ağustostan bir görüntü kullanıldı. 117 sınıf haritasındaki 6.779.187 hücre ve altı sınıf için 2.808 karşılaştırma denetlendi. Güncelleme öncesinde ve sonrasında 13 kesitin ve 19 raporun verileri bire bir aynı kaldı. Model yeniden eğitilmedi.</p>
+<p>468 kesit ve tarih çiftinin 282’sinde ortak alan %50’nin üzerinde kaldı. Diğer 186 çiftte kesitin yarısından azı karşılaştırılabildi. Ortak alan dışında ne olduğunu bu karşılaştırmadan çıkaramayız.</p>
+<h3>Akbelen’de sınırın etkisi</h3>
+<p>16 Ağustos 2018 ile 9 Ağustos 2026 arasındaki ağaç örtüsü değişimi, seçilen sınırın her iki tarihte de sınıflandırılan bölümünde hesaplandı.</p>
+<table><thead><tr><th scope="col">Sınır</th><th scope="col">Ortak alan</th><th scope="col">Kapsam</th><th scope="col">Net fark</th></tr></thead><tbody>
+<tr><th scope="row">Hazır kesit</th><td>3.136,81 ha</td><td>%65,37</td><td>−83,80 ha</td></tr>
+<tr><th scope="row">Örnek GeoJSON</th><td>1.109,10 ha</td><td>%63,67</td><td>−60,67 ha</td></tr></tbody></table>
+<small>Örnek sınır 1.741,93 hektardır. Bu sınırda 30,13 ha ağaç örtüsü sınıfına girdi, 90,80 ha sınıftan çıktı. Sınıf değişiminden tek başına neden veya sorumlu belirlenemez.</small>
+</section>
+<section><h2>Yazılım denemeleri</h2>
+<p>Linux, Python 3.12 ve Chromium 158 ortamında 31 test grubunun 29’u ilk turda geçti. Tam HTML açılırken ve kaydedilen maden karşılaştırması sınanırken sekme kapandı. Geçici araçlar diske taşınıp kullanılabilir bellek artırıldığında iki tekrar da geçti.</p>
+<dl>
+<dt>Çizim ve rapor</dt><dd>Klavyeyle sınır çizme, GeoJSON yükleme, yanlış geometriyi reddetme, kesit değiştirme ve iki sayfalık rapor denendi. HTML, CSV, JSON, GeoJSON ve PDF çıktıları aynı örnek sınırla kontrol edildi.</dd>
+<dt>Kesinti ve geri dönüş</dt><dd>Akbelen’den Bafa’ya geçiş iki kez kesildi. Seçim korundu ve yeniden deneme doğru sınırı getirdi. Dokuz zorunlu durdurmada güncelleme ve geri alma sınandı. Güncelleme uygulandığında ve geri alındığında aynı örnekteki altı arazi sınıfının sonucu değişmedi.</dd>
+<dt>QGIS</dt><dd>QGIS 3.40.6 ile 210 göreli katman bağlantısı açıldı ve başlangıç haritası çizdirildi. 13 çok bantlı GeoTIFF, 117 sınıf haritası, 78 değişim katmanı, kesit sınırları ve 9 nitrat istasyonu kontrol edildi. Masaüstü arayüzünde elle kullanım sınanmadı.</dd>
+</dl>
+<h3>Atlas üretiminin bellek maliyeti</h3>
+<table><thead><tr><th scope="col">Üretim yöntemi</th><th scope="col">En yüksek bellek</th><th scope="col">Üretim süresi</th></tr></thead>
+<tbody><tr><th scope="row">Sıralı sıkıştırma öncesi</th><td>420,4 MiB</td><td>33,05 sn</td></tr><tr><th scope="row">Sıralı sıkıştırma sonrası</th><td>351,1 MiB</td><td>36,73 sn</td></tr></tbody></table>
+<p>İki yöntem de aynı ortamda birer kez ölçüldü. Kesitleri sırayla sıkıştırmak Python işleminin en yüksek bellek kullanımını yaklaşık %16,5 azalttı. Üretim 3,68 saniye daha uzun sürdü. Tarayıcının bellek ihtiyacı ayrıca değişir.</p>
+<small>16 Mbit/sn ve 180 ms gecikme benzetiminde yerel uygulamanın ilk görünümü 0,75 saniyede, harita 12,22 saniyede hazır oldu. Bu ölçüm harici görüntü hizmetlerinin hızını göstermez.</small>
+</section>
+<section><h2>Kullanım sınırları</h2>
+<ul><li><strong>Cihazlar.</strong> Windows kurulumu, fiziksel telefon, TalkBack ve VoiceOver doğrulanmadı. Telefonda iki tarihi karşılaştırmak için <a href="/">Keşfet</a> sayfasını kullan. Tam atlasta çalışmayı kaydetmeden önce sınırını GeoJSON olarak sakla.</li>
+<li><strong>Dış bağlantılar.</strong> Hazır alanların dışındaki bir konum için canlı veri akışı son testlerde yeniden denenmedi. Beş Bakanlık PDF’si 23 Aralık’taki doğrudan erişim denemesinde HTTP 503 döndürdü. Önceki kaynak ve sayfa kayıtları teknik pakette duruyor.</li>
+<li><strong>Göstergeler.</strong> PM10 ve nitrat ölçümleri istasyona, biyokütle ve karbon değerleri kendi dönem ve alanlarına aittir. Çizdiğin sınıra taşınamaz.</li>
+<li><strong>Senaryolar.</strong> 2030, 2035 ve 2040 sonuçları varsayımlara bağlıdır. Gelecekte ne olacağına ilişkin kesinlik taşımaz.</li></ul>
+<aside><strong>Maden taramasını yalnızca inceleme için kullan.</strong> 13 bağımsız maden kesitinde birleşik model ve ortak işaret yöntemi, gözlenen 5,53 hektarlık açılmanın hiçbir bölümünü belirleyemedi. Bu sonuç ayrı maden deneyiyle sınırlıdır. Haritada işaret bulunmaması, zeminin açılmadığını kanıtlamaz.</aside>
+</section><footer><a href="/">Başlangıca dön</a> · <a href="/yontem.html">Bilimsel yöntem</a> · <a href="/veri/gozlemler.csv" download>Gözlemleri indir</a><div class="tt-profiles tt-bottom">
+  <a href="https://github.com/TugceTay" aria-label="Tuğçe Tay · GitHub" title="GitHub · Tuğçe Tay" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><use href="#tt-github"/></svg></a>
+  <a href="https://tugcetay.tr/" aria-label="Tuğçe Tay · Kişisel site" title="tugcetay.tr" target="_blank" rel="noopener noreferrer"><svg width="31" height="24" viewBox="68 206 1100 840" aria-hidden="true"><use href="#tt-monogram"/></svg></a>
+</div></footer>
+</main></body></html>
