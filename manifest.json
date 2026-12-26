@@ -17,7 +17,7 @@
   {
     "path": "dist/atlas.html",
     "parts": [],
-    "sha256": "b4f10f65d9025bda56b0eb505f397c101dfc5953532ea1afef84e4cf8b2bd2b3"
+    "sha256": "48ad0abca0ae944769ef7634a192ed767c28dbd26a6b1b45073c9fb3dd845b46"
   },
   {
     "path": "dist/cep.html",
@@ -332,7 +332,7 @@
   {
     "path": "dist/index.html",
     "parts": [],
-    "sha256": "6660bd1271f9874af0c6b03f6eaa09a9d26823bd806498eab742093e78ac1124"
+    "sha256": "606c41bd20318fe8c0ae7ffe3b5d6d3e1d9a73f0eb059a97a4ea5af094063c02"
   },
   {
     "path": "dist/islik.css",
@@ -347,7 +347,7 @@
   {
     "path": "dist/kesfet.js",
     "parts": [],
-    "sha256": "296eb9d767cddc313c20bdaed59ad19722f257f7cddd307718dd2701ff26feed"
+    "sha256": "1a4317c1df4e22a8ec2d64c46189ab86fb20984457b5f394f004a1d976a2cc18"
   },
   {
     "path": "dist/kesit/akbelen.bin",
@@ -459,7 +459,7 @@
   {
     "path": "dist/kilavuz.html",
     "parts": [],
-    "sha256": "b237a9954188834e02a1cd50cdbbe910377ad3b9e05171cf4c2e1e0f0f59da4f"
+    "sha256": "afadb88a1b677b9429f3848eae1fb2081f1932eb3baf43c62536591594c250c7"
   },
   {
     "path": "dist/marka/TerraTrace-koyu-zemin.svg",
@@ -499,7 +499,7 @@
   {
     "path": "dist/okuma.css",
     "parts": [],
-    "sha256": "ac8ab34c5c17e8bb71c1493cbff2569e43281b2627e7ed8a0e2e27ccb18c2646"
+    "sha256": "c666b3a78bc368bf065a02cae94f75a6a2abc2521d0b57cef160f1c00f6bd05f"
   },
   {
     "path": "dist/ornek/akbelen.geojson",
@@ -701,7 +701,7 @@
   {
     "path": "dist/sinirlar.html",
     "parts": [],
-    "sha256": "f87e348325f9e545c5f1734df2e56cb0f5b04fd9ae1be3f7ee1bebecb95d4dd0"
+    "sha256": "dfccdf2e1f4c29abb1101fe1544dd160dab8ec64111367045cc8dce4a794f4ec"
   },
   {
     "path": "dist/tema.js",
@@ -726,12 +726,12 @@
   {
     "path": "dist/yontem.html",
     "parts": [],
-    "sha256": "ecb9c5591b12b8d2f862ecbc1befcdb88f27462cceb7eff146fb94097eb0e18a"
+    "sha256": "39dd0919901c12c39bd0c140ada97dd7fcf4d8b259758e7dd7c14393fbcb613b"
   },
   {
     "path": "dist/dogrulama.html",
     "parts": [],
-    "sha256": "7665d9a3f2c470fa322f06e4f51722c6da417daee0bd70a4d71313c134de1aad"
+    "sha256": "d2d8d4683483e8d1ecd12bb77e27381e4b989df79dc27e053e3e5666b756e876"
   },
   {
     "path": "dist/uyum/akbelen-2020.json",
@@ -791,7 +791,7 @@
   {
     "path": "dist/uyum/sayfa.js",
     "parts": [],
-    "sha256": "e41938acd7a667d9c67966078ec54bf253020f624b25d1c786515d801913eadc"
+    "sha256": "9035c067336b6d044d495a5d1051c95fa95b05a9d858a3ac6b4356397cedea55"
   },
   {
     "path": "dist/uyum/sulak.json",
@@ -932,5 +932,10 @@
     "path": "dist/uyum/dw-cokertme-2026.json",
     "parts": [],
     "sha256": "ce4226bebc101f27ba2ffa4c5f5025d2aece982eb9f204d7121ffadce98ff233"
+  },
+  {
+    "path": "dist/uyum/karsilastirmalar.csv",
+    "parts": [],
+    "sha256": "a4464133868d9d48be51ae9565970b18bc6b05f4845642c7bb0464a69adb73fd"
   }
 ]

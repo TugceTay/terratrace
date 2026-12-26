@@ -2741,17 +2741,23 @@ D.addEventListener('keydown',e=>{if(e.key==='Escape'&&draft&&!$('dialog').open)$
 
 function sources(){
  const r=REPORT;
+ const pilot=['cokertme','akbelen','bafa'].includes(site);
+ const selected=reportSelection57?.data===raw?Number(reportSelection57.b):0;
+ const observation=Number.isInteger(selected)&&selected>=2018&&selected<=2026?selected:2021;
+ const checkPath='/dogrulama.html'+(pilot?'?alan='+site+'&amp;yil='+observation+'&amp;urun=TD':'');
  popup('Kaynaklar ve yöntem','<h3>Sonucu nasıl okumalı?</h3>'+
  '<p><b>Gözlem</b> · İki tarihte de sınıflandırılan alan karşılaştırılır. Örtü değişimi, değişimin nedenini tek başına açıklamaz.</p>'+
  '<p><b>Senaryo</b> · 2030, 2035 ve 2040 haritaları 2026 başlangıçlı koşullu yolları gösterir. Alan hesabını iki gözlemin ortak alanından ayrı oku.</p>'+
  '<p><b>Maden çevresi</b> · Bağımsız sınamada birleşik model ve ortak işaret yöntemi, 13 yeni kesitteki 5,53 ha referans açılmanın tamamını kaçırdı. İşaret bulunmayan yerde de değişim olabilir.</p>'+
- (web60?'<p><a href="/yontem.html" target="_blank" rel="noopener">Bilimsel yöntem ve veri kayıtları</a> · <a href="/kilavuz.html" target="_blank" rel="noopener">Kullanım kılavuzu</a></p>':'')+
+ '<h3>Haritalar arası uyum</h3>'+
+ '<p>Çökertme, Akbelen ve Bafa Gölü için 2018–2026 ağustos çekimlerini Dynamic World V1 ile, 2020 ve 2021 gözlemlerini ayrıca yıllık ESA WorldCover ile karşılaştırdık. Üç ürünün ortak alanı seçilince her çift aynı hücrelerle değerlendirilir. Kapsam, uyum, Cohen Kappa ve sınıf bazında F1 değerleri hazır kesitin sınırına aittir. Çizdiğin poligon bu hesaba girmez.</p>'+
+ (web60?'<p><a href="'+checkPath+'" target="_blank" rel="noopener">'+(pilot?'Kesitin '+observation+' karşılaştırmasını aç':'Üç pilot kesiti incele')+'</a> · <a href="/yontem.html#harita-uyumu" target="_blank" rel="noopener">Bilimsel yöntem</a> · <a href="/yontem.html#kaynakca" target="_blank" rel="noopener">Kaynakça</a> · <a href="/sinirlar.html#harita-uyumu" target="_blank" rel="noopener">Kapsam ve güvenilirlik</a> · <a href="/kilavuz.html#harita-uyumu" target="_blank" rel="noopener">Kullanım kılavuzu</a></p>':'')+
  '<h3>Seçilen alan</h3><p>EPSG '+grid.epsg+' · '+grid.w+' × '+grid.h+' hücre · 20 m. Arazi örtüsü ve senaryo aynı ızgarada hesaplanır. Arşiv görüntüleri kendi çözünürlüklerinde çizilir.</p><h3>Görüntü kayıtları</h3>'+
  [...new Set([...Object.keys(raw.archive),...Object.keys(frames)])].sort().map(y=>{
   const r=frames[y]||raw.archive[y];return '<p><b>'+date(r.date)+'</b> · '+r.grid.step+' m<br>'+(r.items||[r]).map(q=>link(q.source,q.id)).join('<br>')+'</p>'
- }).join('')+'<h3>Sınıflandırma ne kadar tutarlı?</h3><p>XGBoost · 24 özellik. 18 yeni eğitim alanı, eğitimden ayrı tutulan 7 test alanı ve 70.000 test hücresi. 2021 ESA WorldCover ile altı sınıfta karşılaştırıldı.</p>'+
+ }).join('')+'<h3>Arşivdeki model testi</h3><p>XGBoost sınıflayıcısı 24 değişken kullanır. Genişletilmiş model, ESA WorldCover 2020 ve 2021 etiketleriyle eşleştirilmiş 181.552 örnekle eğitildi. Aşağıdaki tabloda eğitim dışında tutulan yedi kesitteki 70.000 örnek, eşik uygulanmadan WorldCover 2021 ile karşılaştırılıyor.</p>'+
  tbl(['Eğitim','Uyum','Makro F1'],['Ege','TR33'].map(n=>[n==='Ege'?'Ege':'Genişletilmiş','%'+fmt(100*r[n].accuracy),fmt(r[n].macro,3)]))+
- '<p>Bu değerler saha veya gelecek doğruluğu ölçmez. Tarım ile ağaç örtüsü, çıplak zemin ile yapılaşma karışabilir. 55 altındaki sınıf puanı değişim hesabına girmez.</p>'+
+ '<p>Genişletilmiş modelin 55 puan eşiğini geçen 48.349 örnekte uyumu %79,90, Cohen Kappa değeri 0,745. Bu örnek testi, kesitin hektar bazlı karşılaştırmasından ayrıdır. İkisi de saha doğruluğunu veya gelecek tahminlerinin başarısını ölçmez. Tarım ile ağaç örtüsü, çıplak zemin ile yapılaşma karışabilir. 55 altındaki sınıf puanı değişim hesabına girmez.</p>'+
  '<h3>Bir değişimi ne açıklayabilir?</h3><p>Yangın için bitki azalışı, yanık indisi ve olay çevresi veya 375 m içinde ısı kaydı aranır. Maden için 2019 envanterine 500 m yakınlık ve en az dört hücrelik açılma gerekir. Yapılaşmada yapı indisi artışı ile bina izi veya yola yakın yapılı küme birlikte aranır. Su ve yeniden yeşillenme de ayrıca incelenir.</p>'+
  '<p>Isı kayıtları 2018–2025, yangın çevreleri 2018–2026 dönemini kapsar. 2026 geçicidir. Bina verisi tarihsiz, yollar 2020 kesitidir. Bir iz kaydının bulunmaması olayın gerçekleşmediğini kanıtlamaz.</p>'+
  (obs?'<h3>Mevsim ve radar katmanları</h3><p>Mayıs veya haziran ile ağustos arasındaki NDVI farkı, ardışık iki yılda aynı yönde en az 0,20 ise haritada işaretlenir. Örtü dizileri sadece yaz sınıflarını karşılaştırır. Radar geçmiş yüzey özelliklerini gösterir.</p><p>'+esc(obs.credit)+' · '+link('https://registry.opendata.aws/esa-worldcover-vito-composites/','Kaynak')+'</p><p>Yeni ağaç modelleri 57 temel, 14 mevsim ve 6 radar özelliğini kullanır. İki U-Net sürümü 24 ve 38 kanallıdır. Değişimin kalıcı olup olmadığı yerinde doğrulanmadı.</p>':'')+
@@ -2763,7 +2769,7 @@ function sources(){
  '<p>DEM yükseklik ve eğimi, NASA POWER şubat–temmuz hava koşullarını, 2020 yol arşivi ulaşım yoğunluğunu sağlar. Yapılı yüzeyler yalnızca başlangıç çekiminden gelir. Kaba iklim hücrelerinde parsel ölçeğinde ölçüm yoktur. Modellerin veri sürümleri geçmiş yıllardan sonra güncellenmiş olabilir.</p>'+
  (raw.forecast?.indexes?'<details><summary>Modelin kullandığı çekimler</summary>'+Object.values(raw.forecast.indexes).map(z=>'<p>'+date(z.date)+' · '+z.items.map(t=>link(t.source,t.id)).join(', ')+'</p>').join('')+'</details>':'')+
  '<p>'+esc(REPORT.demCredit)+'</p>'+
- '<h3>Veriler ve lisanslar</h3><p>Contains modified Copernicus Sentinel data 2018–2026 · USGS Landsat C2 · '+link(links.wc,'ESA WorldCover 2021, CC BY 4.0')+' · '+link(links.effis,'EFFIS / Copernicus EMS')+' · '+link(links.fire,'NASA FIRMS')+' · '+link(links.mine,'Maus vd., CC BY-SA 4.0')+' · '+link(links.building,'Microsoft GlobalMLBuildingFootprints')+' · '+link(links.road,'© OpenStreetMap katkıcıları, ODbL')+' / Geofabrik.</p><details><summary>Yazı tipi ve veri lisansı metinleri</summary><pre>'+esc(LICENSES)+'</pre></details>')
+ '<h3>Veriler ve lisanslar</h3><p>Contains modified Copernicus Sentinel data 2018–2026 · USGS Landsat C2 · '+link(links.wc,'ESA WorldCover 2020 ve 2021, CC BY 4.0')+' · '+link('https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1','Dynamic World V1, CC BY 4.0')+' · '+link(links.effis,'EFFIS / Copernicus EMS')+' · '+link(links.fire,'NASA FIRMS')+' · '+link(links.mine,'Maus vd., CC BY-SA 4.0')+' · '+link(links.building,'Microsoft GlobalMLBuildingFootprints')+' · '+link(links.road,'© OpenStreetMap katkıcıları, ODbL')+' / Geofabrik.</p><details><summary>Yazı tipi ve veri lisansı metinleri</summary><pre>'+esc(LICENSES)+'</pre></details>')
 }
 $('how').onclick=$('source').onclick=sources;
 function save(blob,name){

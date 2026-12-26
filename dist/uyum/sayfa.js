@@ -322,6 +322,15 @@ async function init(){
   $('wetland').ontoggle=wetland;
   if($('wetland').open)wetland();
   await update(true,p.get('urun'));
+  function goToSection(){
+    url.hash=location.hash;
+    const id=url.hash.slice(1);
+    if(!['arsiv','wetland','yontem'].includes(id))return;
+    if(id==='wetland')$('wetland').open=true;
+    requestAnimationFrame(()=>$(id).scrollIntoView({block:'start'}));
+  }
+  window.addEventListener('hashchange',goToSection);
+  goToSection();
 }
 init().catch(e=>text('status','Veri yüklenemedi. '+e.message));
 })();

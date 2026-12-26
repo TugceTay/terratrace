@@ -7,7 +7,7 @@
 
 TerraTrace, uydu görüntülerini kullanarak arazi örtüsündeki değişimi ölçen ve farklı gelecek senaryolarını haritada karşılaştıran bir **coğrafi analiz uygulamasıdır**. Uzaktan algılama, makine öğrenmesi ve coğrafi bilgi sistemlerini bir araya getirir.
 
-**[Uygulamayı aç](https://terratrace.tugcetay.tr/)** · [Kullanım kılavuzu](https://terratrace.tugcetay.tr/kilavuz.html) · [Bilimsel yöntem ve kaynaklar](https://terratrace.tugcetay.tr/yontem.html) · [Analiz sınırları](https://terratrace.tugcetay.tr/sinirlar.html)
+**[Uygulamayı aç](https://terratrace.tugcetay.tr/)** · [Kullanım kılavuzu](https://terratrace.tugcetay.tr/kilavuz) · [Bilimsel yöntem](https://terratrace.tugcetay.tr/yontem) · [Kaynakça](https://terratrace.tugcetay.tr/yontem#kaynakca) · [Kapsam ve güvenilirlik](https://terratrace.tugcetay.tr/sinirlar)
 
 ## Çökertme’de ağaç örtüsü nasıl değişti?
 
@@ -56,11 +56,19 @@ Senaryolar tam kesit üzerinde hesaplanır ve sonra seçilen sınıra kırpılı
 
 Üç kesitin 2018–2026 ağustos çekimlerine ait 27 Dynamic World V1 katmanını [haritada açabilirsiniz](https://terratrace.tugcetay.tr/dogrulama?alan=cokertme&yil=2021&urun=TD&ortak=1). 2020 ve 2021 için üç ürünün ortak alanı ayrıca hesaplanır. Bu alanda üç harita çiftinin uyumu, Cohen Kappa katsayıları ve üçünün aynı sınıfı verdiği yüzölçümü birlikte gösterilir. Yöntem bölümünde ESA 90 sulak alan sınıfının etkisi incelenebilir.
 
+[57 karşılaştırma (CSV)](dist/uyum/karsilastirmalar.csv) her çiftin kendi alanında 39, üç ürünün ortak alanında 18 sonuç içerir. [Çökertme örneği](https://terratrace.tugcetay.tr/kilavuz#harita-uyumu) ile matrisi okuyabilir, [uyum ve Kappa hesabını](https://terratrace.tugcetay.tr/yontem#olcutler) ve [bağımsız doğrulamanın durumunu](https://terratrace.tugcetay.tr/sinirlar#harita-uyumu) inceleyebilirsiniz. TerraTrace ve Dynamic World aynı Sentinel-2 çekimlerine dayandığı için iki ürünün hataları ortak olabilir.
+
 Yayımlanan sonuçları görmek için Google hesabı gerekmez. Kendi çekim kontrolünüzü yapmak için seçili görüntünün Earth Engine betiğini Code Editor’da çalıştırabilirsiniz. GeoJSON dosyası tarayıcıda işlenir. Hesap bilgisi veya API anahtarı uygulamaya girilmez. Yüklenen yerel katman bu oturuma özeldir. Tam görüntü kimliği eşleşmeyen dosyalar kabul edilmez.
 
 Dış ürünler [ESA WorldCover](https://esa-worldcover.org/en/data-access) ve [Google Dynamic World V1](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) için [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) geçerlidir. Contains modified Copernicus Sentinel data. Ortak sınıflar ve kapsam kuralları uygulamanın yöntem bölümündedir.
 
-Doğrulama testlerini Node.js 24 ile `node test/uyum.cjs` komutuyla çalıştırabilirsiniz.
+Node.js 24 ile sırasıyla harita hesaplarını, 57 satırlık CSV’yi ve belgelere aktarılan sonuçları denetleyebilirsiniz.
+
+```sh
+node test/uyum.cjs
+node test/karsilastirmalar.cjs
+node test/belgeler.cjs
+```
 
 ## Web uygulamasının mimarisi
 
