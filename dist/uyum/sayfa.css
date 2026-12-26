@@ -1,0 +1,67 @@
+.inceleme main{max-width:1190px;padding-bottom:42px}
+.hero,.split{display:flex;align-items:end;justify-content:space-between;gap:18px}
+.hero{padding:clamp(25px,4.5vw,64px) 0 28px}
+.kicker,.eyebrow{font:400 .78rem/1.5 var(--mono);letter-spacing:.08em;color:var(--blue);text-transform:uppercase}
+.inceleme h1{font:400 clamp(2.15rem,4.3vw,4.6rem)/1.1 var(--serif);letter-spacing:-.055em;margin:12px 0;text-wrap:balance}
+.lead,.limit,.block p,.block li,#status{color:var(--quiet);max-width:76ch;line-height:1.56;text-wrap:pretty}
+.jump,.inline,.block summary,.outline,#clear{color:var(--blue);font-weight:600}
+.jump{white-space:nowrap}
+.inline{display:inline;text-decoration:underline;text-underline-offset:3px}
+.controls{display:flex;align-items:center;gap:16px 3%;border-block:1px solid var(--rule);padding:17px 0;flex-wrap:wrap}
+.controls label{font-size:.83rem;color:var(--quiet);display:grid;gap:5px;min-width:145px;flex:1}
+.controls label:nth-child(3){flex:1.8}
+.controls select{border:1px solid var(--rule);border-radius:5px;background:var(--paper);color:var(--ink2);padding:9px 12px;font-size:1rem;font-weight:600;width:100%;min-height:44px}
+.controls option{color:var(--ink2);background:var(--paper)}
+.controls #commonLabel{display:flex;align-items:center;gap:7px;cursor:pointer;font-size:.93rem}
+#common{width:19px;height:19px;accent-color:var(--blue)}
+#status{margin-top:20px}
+.desk{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,1fr);gap:clamp(24px,5vw,75px);align-items:center;margin:28px 0 42px}
+.maptabs{display:flex;gap:22px;flex-wrap:wrap}
+.maptabs button{font-weight:600;font-size:.96rem;min-height:45px;border-bottom:3px solid transparent}
+.maptabs button[aria-pressed=true]{border-color:var(--blue);color:var(--blue)}
+.raster{position:relative;background:radial-gradient(var(--rule) .8px,transparent .9px) 0 0/8px 8px,var(--panel);overflow:visible}
+#map{display:block;width:100%;image-rendering:pixelated;cursor:crosshair}
+.compass,.km{position:absolute;pointer-events:none;font:400 .8rem var(--mono);padding:4px 6px;background:var(--paper);text-align:center}
+.compass{top:8px;right:8px}.km{bottom:9px;left:9px;border:solid var(--ink2);border-width:0 1.5px 1.5px;white-space:nowrap;font-size:.68rem;padding:1px}
+#key{margin-top:14px;display:flex;gap:7px 16px;flex-wrap:wrap;font-size:.83rem}
+#key span{display:inline-flex;gap:6px;align-items:center}
+#key i{width:12px;height:12px;box-shadow:inset 0 0 0 1px #0001}
+#point{display:block;font:400 .77rem/1.5 var(--mono);min-height:48px;overflow-wrap:anywhere}
+.summary h2,.block h2{font:400 clamp(1.69rem,2.4vw,2.45rem)/1.18 var(--serif);letter-spacing:-.04em;margin:9px 0 13px}
+#ratio{display:block;font:400 clamp(3.5rem,5.45vw,5.9rem)/1.1 var(--serif);letter-spacing:-.065em}
+#bar{display:flex;height:8px;margin:15px 0 13px}
+#numbers{margin:20px 0}
+#numbers div{display:flex;justify-content:space-between;align-items:center;gap:5px;border-block-end:1px solid var(--rule);padding:8px 0}
+#numbers dt{font-size:.93rem;color:var(--quiet)}
+#numbers dd{margin:0;text-align:right;font:400 .91rem/1.4 var(--mono)}
+.limit,#matInfo,.block details p,#selected,#fileStatus{font-size:.93rem}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:19px 0 4px}
+.actions button,.outline,.upload{position:relative;display:inline-flex;justify-content:center;align-items:center;min-height:44px;border-radius:5px;border:1px solid var(--rule);font-weight:600;font-size:.92rem;padding:11px 15px;cursor:pointer}
+.actions button:first-child,.upload{color:var(--oncta);background:var(--cta);border-color:var(--cta)}
+.actions button:hover,.outline:hover,.upload:hover{border-color:var(--blue);opacity:.86}
+.actions .upload input{position:absolute;inset:0;width:100%;opacity:0}
+.upload:focus-within{outline:2px solid var(--blue);outline-offset:3px}
+.block{padding:clamp(24px,3.2vw,44px) 0;border-top:1px solid var(--ink2);scroll-margin-top:15px}
+.block p,.block li{margin:10px 0 12px;max-width:92ch}
+.block ol{padding-left:22px}
+.block details{border-top:1px solid var(--rule);margin-top:8px}
+.block summary{padding:15px 0 10px;cursor:pointer}
+.block summary:hover{text-decoration:underline}
+.scroll{margin:17px 0 15px;width:100%;overflow-x:auto}
+.inceleme table{width:100%;border-collapse:collapse;line-height:1.35;white-space:nowrap}
+.inceleme th,.inceleme td{padding:12px 9px;border-bottom:1px solid var(--rule);text-align:right;font-size:.93rem}
+.inceleme td{font:400 .88rem var(--mono)}
+.inceleme th:first-child,.inceleme td:first-child{text-align:left;font:600 .94rem var(--sans)}
+.inceleme .scroll tr>:first-child{position:sticky;left:0;background:var(--paper);z-index:1}
+.inceleme #matrix td{padding:0;border:2px solid var(--paper)}
+#matrix button{padding:12px 10px;width:100%;display:block;text-align:right;background:var(--tint)}
+#matrix button:hover,#matrix button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--blue)}
+#matrix button:disabled{cursor:default;opacity:.6}
+#matrix button:focus-visible{outline-offset:-3px!important}
+#selected:not(:empty),#fileStatus:not(:empty){color:var(--blue);font-weight:600}
+#fileStatus,#sourceInfo,#sceneInfo,#dwState{overflow-wrap:anywhere}
+#clear{flex-shrink:0;min-height:44px}
+#cross{white-space:normal;max-width:660px}
+@media(max-width:900px){.desk{grid-template-columns:1fr;gap:22px}.hero,.split{align-items:start;flex-direction:column;gap:8px}.lead{max-width:100%}.controls{gap:12px}.controls label{min-width:135px}.summary h2{margin-bottom:5px}.block .scroll th,.block .scroll td,.inceleme .scroll tr>:first-child{font-size:.82rem}.block .scroll th,.block .scroll td{padding:10px 8px}}
+@media(max-width:610px){.controls label:nth-child(3){flex:1 0 100%}.controls label{min-width:0}.controls select{padding-inline:5px}.desk{margin-top:12px}.maptabs{gap:15px}.maptabs button{font-size:.86rem}#numbers dd{font-size:.82rem}.jump,.lead,.block p{font-size:.94rem}.actions button{padding:10px;font-size:.84rem}.km{font-size:9px}}
+@media print{.actions,.jump,#dynamic,.outline,#clear,.maptabs{display:none}.desk,.block{break-inside:avoid}.desk{grid-template-columns:1fr 1fr}.scroll{overflow:visible}.inceleme table *{font-size:8pt!important}#matrix button{padding:5px}.controls select{border:none}}

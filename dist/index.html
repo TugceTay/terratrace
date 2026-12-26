@@ -2,8 +2,8 @@
 <meta property="og:site_name" content="TerraTrace"><meta property="og:locale" content="tr_TR"><meta property="og:type" content="website"><meta property="og:title" content="TerraTrace · Uydu verileriyle arazi değişim atlası"><meta property="og:description" content="TerraTrace ile Sentinel-2 görüntülerini karşılaştırın, arazi örtüsündeki değişimi hektar cinsinden ölçün ve farklı gelecek senaryolarını haritada inceleyin."><link rel="icon" type="image/svg+xml" href="/sade.svg"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><meta property="og:image" content="/gozlem/cokertme-2026.jpg"><meta property="og:image:width" content="353"><meta property="og:image:height" content="289"><meta property="og:image:alt" content="Muğla, Çökertme kıyısı · Ağustos 2026 uydu görüntüsü"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="/gozlem/cokertme-2026.jpg">
 <link rel="preload" href="/harf/name.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="/harf/text.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/ortak.css"><link rel="stylesheet" href="/kesfet.css?v=8aca06536af4db">
-<script src="/tema.js"></script><script src="/yerler.js?v=2eb736e452327b" defer></script><script src="/duyarlilik.js?v=f4f2712ee82fa5" defer></script><script src="/kesfet.js?v=63d8ed7322de33" defer></script>
+<link rel="stylesheet" href="/ortak.css"><link rel="stylesheet" href="/kesfet.css?v=23da0e00b0c2a5">
+<script src="/tema.js"></script><script src="/yerler.js?v=2eb736e452327b" defer></script><script src="/duyarlilik.js?v=f4f2712ee82fa5" defer></script><script src="/kesfet.js?v=296eb9d767cddc" defer></script>
 <meta name="author" content="Tuğçe Tay"><link rel="author" href="https://tugcetay.tr/">
 <!-- GitHub mark, Primer Octicons
 MIT License
@@ -49,6 +49,7 @@ SOFTWARE.-->
  <nav id="nav" aria-label="Atlas">
  <a href="/" aria-current="page">Keşfet</a>
  <a id="navFull" href="/atlas.html">Tam atlas</a>
+ <a id="navCheck" href="/dogrulama.html">Doğrulama</a>
  <a class="extra" href="/kilavuz.html">Kullanım kılavuzu</a>
  <a class="extra" href="/yontem.html">Bilimsel yöntem</a>
  <a class="extra" href="/sinirlar.html">Kapsam ve sınırlar</a>
@@ -135,7 +136,7 @@ SOFTWARE.-->
  </section>
  <section class="references"><div><h2>Yöntem ve veriler</h2><p>Güncel veri seti Türkiye’de 13 çalışma alanını kapsıyor. Arazi örtüsünü 2018–2026 arasındaki ağustos gözlemleriyle, uydu görüntülerini ise 2020, 2023 ve 2026 yılları için karşılaştırabilirsin.</p>
  <p>Kendi sınırını çizmek, senaryoları karşılaştırmak veya QGIS ve ArcGIS için katman indirmek istersen tam atlası açabilirsin.</p></div>
- <div class="links"><a href="/yontem.html">Bilimsel yöntem ve kaynaklar</a><a href="/sinirlar.html">Kapsam ve güvenilirlik</a><a href="/ornek/akbelen.pdf">Akbelen raporu <span>PDF</span></a><a href="/ornek/akbelen.geojson" download>Örnek sınır <span>GeoJSON</span></a><a href="/veri/gozlemler.csv" download>Gözlem kayıtları <span>CSV</span></a></div>
+ <div class="links"><a href="/dogrulama.html" id="refCheck">Harita uyumu ve doğrulama</a><a href="/yontem.html">Bilimsel yöntem ve kaynaklar</a><a href="/sinirlar.html">Kapsam ve güvenilirlik</a><a href="/ornek/akbelen.pdf">Akbelen raporu <span>PDF</span></a><a href="/ornek/akbelen.geojson" download>Örnek sınır <span>GeoJSON</span></a><a href="/veri/gozlemler.csv" download>Gözlem kayıtları <span>CSV</span></a></div>
  </section>
 </main>
 <footer class="shell"><span>TerraTrace &nbsp; / &nbsp; Arazi değişim atlası</span><span lang="en">Contains modified Copernicus Sentinel data 2018–2026</span><div class="tt-profiles tt-bottom">

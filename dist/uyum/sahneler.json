@@ -1,0 +1,184 @@
+[
+  {
+    "date": "2018-08-16",
+    "datatake": "20180816T085551",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2A_35SNB_20180816_1_L1C",
+        "datetime": "2018-08-16T09:09:56.102000Z",
+        "cloud_pct": 0.0140564594096407,
+        "product_uri": "S2A_MSIL1C_20180816T085551_N0500_R007_T35SNB_20230730T134907.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2A_35SNB_20180816_1_L1C"
+      },
+      {
+        "stac_id": "S2A_35SNB_20180816_0_L1C",
+        "datetime": "2018-08-16T09:02:20.494000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2A_MSIL1C_20180816T085551_N0206_R007_T35SNB_20180816T131413.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2A_35SNB_20180816_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2019-08-13",
+    "datatake": "20190813T084609",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2B_35SNB_20190813_0_L1C",
+        "datetime": "2019-08-13T09:00:07.374000Z",
+        "cloud_pct": 0.0164,
+        "product_uri": "S2B_MSIL1C_20190813T084609_N0208_R107_T35SNB_20190813T105327.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20190813_0_L1C"
+      },
+      {
+        "stac_id": "S2B_35SNB_20190813_1_L1C",
+        "datetime": "2019-08-13T09:00:07.373000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2B_MSIL1C_20190813T084609_N0500_R107_T35SNB_20230504T100748.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20190813_1_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2020-08-15",
+    "datatake": "20200815T085601",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2A_35SNB_20200815_0_L1C",
+        "datetime": "2020-08-15T09:10:02.845000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2A_MSIL1C_20200815T085601_N0209_R007_T35SNB_20200815T104041.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2A_35SNB_20200815_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2021-08-15",
+    "datatake": "20210815T085559",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2B_35SNB_20210815_1_L1C",
+        "datetime": "2021-08-15T09:09:57.010000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2B_MSIL1C_20210815T085559_N0500_R007_T35SNB_20230213T011508.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20210815_1_L1C"
+      },
+      {
+        "stac_id": "S2B_35SNB_20210815_0_L1C",
+        "datetime": "2021-08-15T09:09:57.010000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2B_MSIL1C_20210815T085559_N0301_R007_T35SNB_20210815T100709.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20210815_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2021-08-17",
+    "datatake": "20210817T084601",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2A_35SNB_20210817_0_L1C",
+        "datetime": "2021-08-17T09:00:03.195000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2A_MSIL1C_20210817T084601_N0301_R107_T35SNB_20210817T100501.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2A_35SNB_20210817_0_L1C"
+      },
+      {
+        "stac_id": "S2A_35SNB_20210817_1_L1C",
+        "datetime": "2021-08-17T09:00:03.193000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2A_MSIL1C_20210817T084601_N0500_R107_T35SNB_20230215T223052.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2A_35SNB_20210817_1_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2022-08-02",
+    "datatake": "20220802T084611",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2A_35SNB_20220802_0_L1C",
+        "datetime": "2022-08-02T09:00:11.226000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2A_MSIL1C_20220802T084611_N0400_R107_T35SNB_20220802T105231.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2A_35SNB_20220802_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2022-08-17",
+    "datatake": "20220817T084559",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2B_35SNB_20220817_0_L1C",
+        "datetime": "2022-08-17T09:00:03.094000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2B_MSIL1C_20220817T084559_N0400_R107_T35SNB_20220817T093139.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20220817_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2023-08-15",
+    "datatake": "20230815T085559",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2B_35SNB_20230815_0_L1C",
+        "datetime": "2023-08-15T09:10:02.531000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2B_MSIL1C_20230815T085559_N0509_R007_T35SNB_20230815T111929.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20230815_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2024-08-16",
+    "datatake": "20240816T084559",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2B_35SNB_20240816_0_L1C",
+        "datetime": "2024-08-16T09:00:04.132000Z",
+        "cloud_pct": 0.0102323051609928,
+        "product_uri": "S2B_MSIL1C_20240816T084559_N0511_R107_T35SNB_20240816T105801.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20240816_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2025-08-16",
+    "datatake": "20250816T084621",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2C_35SNB_20250816_0_L1C",
+        "datetime": "2025-08-16T09:00:20.224000Z",
+        "cloud_pct": 0,
+        "product_uri": "S2C_MSIL1C_20250816T084621_N0511_R107_T35SNB_20250816T125553.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2C_35SNB_20250816_0_L1C"
+      }
+    ]
+  },
+  {
+    "date": "2026-08-09",
+    "datatake": "20260809T085559",
+    "tile": "35SNB",
+    "sources_l1c": [
+      {
+        "stac_id": "S2B_35SNB_20260809_0_L1C",
+        "datetime": "2026-08-09T09:09:55.925000Z",
+        "cloud_pct": 0.0273717221234802,
+        "product_uri": "S2B_MSIL1C_20260809T085559_N0512_R007_T35SNB_20260809T110654.SAFE",
+        "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l1c/items/S2B_35SNB_20260809_0_L1C"
+      }
+    ]
+  }
+]

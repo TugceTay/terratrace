@@ -25,3 +25,9 @@
   Cache-Control: no-cache, must-revalidate
 /rapor/Bafa.txt
   Cache-Control: no-cache, must-revalidate
+/dogrulama
+  Cache-Control: no-cache, must-revalidate
+/dogrulama.html
+  Cache-Control: no-cache, must-revalidate
+/uyum/*
+  Cache-Control: no-cache, must-revalidate

@@ -309,3 +309,8 @@ html:has(dialog[open]),html.big{overflow:hidden}
 .engraving{margin:15px 0 8px}
 .engraving svg{max-height:100px}
 @media(max-width:760px){#quality{margin-bottom:9px}#quality summary{min-height:32px}}
+
+@media(min-width:761px) and (max-width:1040px){
+ .mast nav {gap:22px;position:static;transform:none}
+ .mast .utility>a {display:none}
+}

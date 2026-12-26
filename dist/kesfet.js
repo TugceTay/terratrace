@@ -93,6 +93,8 @@ let measureID=0;
 function updateMeasure(){
  const d=focused(),[a,b]=periods[mode()],k=+$('kind').value,site=key,ticket=++measureID;
  const [area,before,after]=d.pairs[a+b],v1=before[k-1],v2=after[k-1];
+ const validationURL='/dogrulama.html'+(['cokertme','akbelen','bafa'].includes(key)?'?alan='+key+'&yil='+([b,a].find(t=>t==='2020'||t==='2021')||'2021'):'');
+ $('navCheck').href=$('refCheck').href=validationURL;
  $('full').href=$('navFull').href='/atlas.html?'+new URLSearchParams({alan:key,ilk:a,son:b,sinif:k});
  $('area').textContent=f(area)+' ha';
  $('percent').textContent='%'+f(area/d.area*100);

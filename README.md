@@ -48,6 +48,18 @@ Keşfet’te seçilen dönem ve sınıf Tam Atlas’a aktarılır. Arazi raporu,
 
 Senaryolar tam kesit üzerinde hesaplanır ve sonra seçilen sınıra kırpılır. 61 kesitin geçmiş sınamasında 2022–2026 ve 2023–2026 dönemi için geçiş F1 puanları sırasıyla 0,3617 ve 0,4016 oldu. Saha doğrulaması ve 2035–2040 için eşdeğer uzunlukta bağımsız bir sınama henüz yok.
 
+## Harita uyumu ve doğrulama
+
+[Karşılaştırmayı aç](https://terratrace.tugcetay.tr/dogrulama.html) · [WorldCover katmanlarının üretimi](tools/worldcover/YONTEM.md)
+
+Çökertme, Akbelen ve Bafa’da 2020 ve 2021 yıllık ESA WorldCover haritaları ile TerraTrace’in ağustos sınıflarını aynı 20 m hücrelerde inceleyebilirsiniz. Matris hücreleri haritada seçilebilir. Hektar tablosu CSV, uyum haritası GeoTIFF olarak indirilir. Yedi kesitlik örnek testi ile kesit içindeki alan hesabı ayrı gösterilir. WorldCover eğitimde kullanıldığı için uyum puanları bağımsız saha doğruluğu sağlamaz.
+
+Üç kesitin 2018–2026 ağustos çekimleri için Dynamic World V1 verisi aynı karo ve çekim koduyla eşleştirilir. Seçili görüntünün Earth Engine betiği, Code Editor’da GeoJSON üretir. Dosya tarayıcıda işlenir. Hesap bilgisi veya API anahtarı uygulamaya girilmez. Yüklenen katman bu oturuma özeldir. Tekil sahne bulunmazsa o tarih için puan üretilmez.
+
+Dış ürünler [ESA WorldCover](https://esa-worldcover.org/en/data-access) ve [Google Dynamic World V1](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) için [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) geçerlidir. Contains modified Copernicus Sentinel data. Ortak sınıflar ve kapsam kuralları uygulamanın yöntem bölümündedir.
+
+Doğrulama testlerini Node.js 24 ile `node test/uyum.cjs` komutuyla çalıştırabilirsiniz.
+
 ## Web uygulamasının mimarisi
 
 Bu depo web uygulamasını ve önceden üretilmiş analiz verilerini içerir. Model eğitimi web uygulamasının dışında yürütülür. **JavaScript** ve **Canvas 2D** ile harita çizimi, poligon kesişimleri, senaryo hesapları ve dışa aktarım tarayıcıda gerçekleşir.

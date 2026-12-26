@@ -7,7 +7,7 @@
   {
     "path": "dist/_headers",
     "parts": [],
-    "sha256": "7ede5604f284d437742687e283390b1a4b0984bf3b39026f9aa383bdbe1fe0ca"
+    "sha256": "2b74fceb390560080b002b0da994162a6e0c019e784e411387d2d8f97eb4ef6b"
   },
   {
     "path": "dist/apple-touch-icon.png",
@@ -332,7 +332,7 @@
   {
     "path": "dist/index.html",
     "parts": [],
-    "sha256": "e0f680fff2ebfb7be7806b683404264388325e570ef0bf46cfee3ccc0d109782"
+    "sha256": "6660bd1271f9874af0c6b03f6eaa09a9d26823bd806498eab742093e78ac1124"
   },
   {
     "path": "dist/islik.css",
@@ -342,12 +342,12 @@
   {
     "path": "dist/kesfet.css",
     "parts": [],
-    "sha256": "8aca06536af4db165a9489148a1a056eb3521ee2e1926406a9bc69c23141068b"
+    "sha256": "23da0e00b0c2a57e0d8c5975c57bef60bbe88aa658f9deb976ca96b268f1df67"
   },
   {
     "path": "dist/kesfet.js",
     "parts": [],
-    "sha256": "63d8ed7322de33a096e6630231545b8f849b3bda07aeaafff7b0525a952f0d77"
+    "sha256": "296eb9d767cddc313c20bdaed59ad19722f257f7cddd307718dd2701ff26feed"
   },
   {
     "path": "dist/kesit/akbelen.bin",
@@ -701,7 +701,7 @@
   {
     "path": "dist/sinirlar.html",
     "parts": [],
-    "sha256": "16ff003e6fd1fa956f6c7e5333d50f11a1d18f38c79843bedca61042fc0d9f03"
+    "sha256": "f87e348325f9e545c5f1734df2e56cb0f5b04fd9ae1be3f7ee1bebecb95d4dd0"
   },
   {
     "path": "dist/tema.js",
@@ -726,6 +726,71 @@
   {
     "path": "dist/yontem.html",
     "parts": [],
-    "sha256": "2d29ec9e609434eb8ea191fe6686b3cfc5f0bc10db25975df653be2eef7bf92e"
+    "sha256": "ecb9c5591b12b8d2f862ecbc1befcdb88f27462cceb7eff146fb94097eb0e18a"
+  },
+  {
+    "path": "dist/dogrulama.html",
+    "parts": [],
+    "sha256": "92881ea0153d9daecde8942af5e24dcbfb73ef79b618c21c58e77dc75e268d5a"
+  },
+  {
+    "path": "dist/uyum/akbelen-2020.json",
+    "parts": [],
+    "sha256": "e6326ac7a1418ae1639cfde26e9516c1ed3ef72e477b6a42612b916f1e6d58bb"
+  },
+  {
+    "path": "dist/uyum/akbelen-2021.json",
+    "parts": [],
+    "sha256": "a7368cc7e9be4e9b01f0894191a8027fb385a30bc5d601bef09b3164d2a434fd"
+  },
+  {
+    "path": "dist/uyum/alanlar.json",
+    "parts": [],
+    "sha256": "072d54c9a89af3770caaf724af377513f399548dba03810db4cd2483770502cc"
+  },
+  {
+    "path": "dist/uyum/bafa-2020.json",
+    "parts": [],
+    "sha256": "4db5334899d551a19a783d1d6d82b30815dbe9a30b63b4f1a69e861c34f8abd6"
+  },
+  {
+    "path": "dist/uyum/bafa-2021.json",
+    "parts": [],
+    "sha256": "1f1617054cc8828de13b510acaede196252c408b657dbba5346798e76b48060f"
+  },
+  {
+    "path": "dist/uyum/cokertme-2020.json",
+    "parts": [],
+    "sha256": "769d368e384a069dd897c2ed414f0a4b9658d33ad223ad14a9a3056843a0d657"
+  },
+  {
+    "path": "dist/uyum/cokertme-2021.json",
+    "parts": [],
+    "sha256": "489476dc8c815dad62548cb97ab802727b430fb0e35a9a922ca06bc8c3192501"
+  },
+  {
+    "path": "dist/uyum/hesap.js",
+    "parts": [],
+    "sha256": "fce05ca03a7c8612048037be140b54d14e26d3946e12ea14c0f5ef2c7d3e35a2"
+  },
+  {
+    "path": "dist/uyum/ornek.json",
+    "parts": [],
+    "sha256": "b277a00a934404db9af53f2c97c3bea033a9def344310decba23ce27c821ee37"
+  },
+  {
+    "path": "dist/uyum/sahneler.json",
+    "parts": [],
+    "sha256": "89313681810a2a23d3db2f17245f49300ee9819401809d540e2cd9a89f11e8d5"
+  },
+  {
+    "path": "dist/uyum/sayfa.css",
+    "parts": [],
+    "sha256": "fb339084033b0df4e5ce1c58bd0a272ea6f3745b5c5349ede79013cbd1c909b7"
+  },
+  {
+    "path": "dist/uyum/sayfa.js",
+    "parts": [],
+    "sha256": "62ee81cd664aacd34d6aca683249ce650bc7df5dc62e948f8618b533eb88ba72"
   }
 ]
