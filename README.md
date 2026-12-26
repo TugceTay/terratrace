@@ -50,7 +50,7 @@ Senaryolar tam kesit üzerinde hesaplanır ve sonra seçilen sınıra kırpılı
 
 ## Harita uyumu ve doğrulama
 
-[Karşılaştırmayı aç](https://terratrace.tugcetay.tr/dogrulama.html) · [WorldCover katmanlarının üretimi](tools/worldcover/YONTEM.md)
+[Karşılaştırmayı aç](https://terratrace.tugcetay.tr/dogrulama.html) · [WorldCover katmanlarının üretimi](tools/worldcover/YONTEM.md) · [Dynamic World toplu veri işlemi](tools/DYNAMIC_WORLD.md)
 
 Çökertme, Akbelen ve Bafa’da 2020 ve 2021 yıllık ESA WorldCover haritaları ile TerraTrace’in ağustos sınıflarını aynı 20 m hücrelerde inceleyebilirsiniz. Matris hücreleri haritada seçilebilir. Hektar tablosu CSV, uyum haritası GeoTIFF olarak indirilir. Yedi kesitlik örnek testi ile kesit içindeki alan hesabı ayrı gösterilir. WorldCover eğitimde kullanıldığı için uyum puanları bağımsız saha doğruluğu sağlamaz.
 
