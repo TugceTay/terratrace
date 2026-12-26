@@ -28,3 +28,7 @@ Test betiği dört yapay geometri örneğine ek olarak altı katmanda toplam 1.0
 
 - ESA WorldCover project 2020 / Contains modified Copernicus Sentinel data (2020) processed by ESA WorldCover consortium.
 - ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+
+## Sulak alan eşlemesinin etkisi
+
+Boş bir çalışma dizininde `python3 /tam/yol/tools/worldcover/sulak.py /tam/yol/cache` komutunu çalıştırın. `sulak.json`, ESA 90 sınıfı çalı ve ot grubuna alındığında değişen hücrelerin sıfırdan başlayan satır sıralı dizinini ve yeni kodunu içerir. Ana katmanlar değişmez. Kaynaklar ve hücre kesişim hesabı aynıdır. Sayfa, iki eşlemenin sonuçlarını aynı TerraTrace haritasında ve her eşlemenin kendi geçerli alanı üzerinden hesaplar. Bu karşılaştırmada Dynamic World maskesi veya arşivin örnek noktaları kullanılmaz.

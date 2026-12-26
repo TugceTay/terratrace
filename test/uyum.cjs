@@ -106,7 +106,7 @@ function synth(w,h){
 }
 function documentOf(scene,rows,block=2){
   const {site,grid:g,date,datatake,tile}=scene,features=[];
-  const image=datatake+'_'+datatake+'_T'+tile;
+  const image=scene.image;
   for(let start=0;start<rows.length;start+=block){
     features.push({type:'Feature',geometry:null,properties:{
       format:'TT-DW-1',collection,site,date,image,width:2*g.w,height:2*g.h,
@@ -151,6 +151,7 @@ function guardrails(){
     {collection:'other'},{format:'TT-DW-2'},{date:'2021-08-15'},{site:'bafa'},
     {width:3},{height:2},{cell:20},{top:0},{left:0},{crs:'EPSG:4326'},
     {image:null},{image:'bad'},{image:'20210817T084600_20210817T084601_T35SNB'},
+    {image:'20210817T084601_20210817T084601_T35SNB'},
     {image:'20210817T084601_20210817T084601_T35SNA'},
     {image:'20210817T084601_20210817T084603_T35SNB'},
     {start:-1},{start:1},{start:4},{start:1.5},{start:null},
@@ -175,6 +176,43 @@ function guardrails(){
   assert.equal(third.missing,5);assert.equal(third.other,11);
   assert.equal(third.mat[2][3],3);
 }
+function checkScene(site,y,target){
+  const key='dw-'+site+'-'+y+'.json',g=target.grid;
+  assert.equal(sites[site].dw[y],key);
+  const f=read('uyum/'+key);
+  assert.equal(f.site,site);assert.equal(f.year,y);assert.equal(f.date,target.date);
+  assert.deepEqual(f.grid,g);assert.equal(f.image,target.image);
+  const d=gunzipSync(Buffer.from(f.bytes,'base64'));
+  assert.equal(d.length,g.w*g.h);assert(d.every(n=>n<=8));
+  const t=api.cells(read('gozlem/'+site+'.json')[y],d.length);
+  const w=api.weights(t,clips[site].weights,sites[site].ha);
+  const clean=t.map(v=>v===7?0:v);
+  const q=api.compare(clean,d,w);
+  const ref=independent(t,d,clips[site].weights);
+  for(const k of ['area','agree','po','k'])approx(q[k],ref[k]);
+  assert.deepEqual(q.mask,ref.mask);
+  assert(q.area>0);
+  if(y==='2024')assert.equal(f.image,'20240816T084559_20240816T085951_T35SNB');
+  if(y==='2020'||y==='2021'){
+    const e=gunzipSync(Buffer.from(read('uyum/'+site+'-'+y+'.json').bytes,'base64'));
+    const common=[api.compare(clean,e,w,d),api.compare(clean,d,w,e),api.compare(e,d,w,clean)];
+    const valid=common[0].mask.map(x=>x===1||x===2?1:0);
+    for(const item of common){
+      approx(item.area,common[0].area);
+      assert.deepEqual(item.mask.map(x=>x===1||x===2?1:0),valid);
+    }
+    if(site==='cokertme'&&y==='2021'){
+      assert.equal(common[1].area.toFixed(2),'1604.35');
+      assert.equal(percent(common[1].po),'55.4805');
+      assert.equal(common[1].k.toFixed(6),'0.423536');
+    }
+    const old=Uint8Array.from(e);
+    for(const [i,c] of read('uyum/sulak.json')[site+'-'+y]){
+      assert.equal(old[i],8);assert(c>=1&&c<=7);old[i]=c;
+    }
+    assert(api.compare(clean,old,w).area>=api.compare(clean,e,w).area-1e-7);
+  }
+}
 async function run(){
   enumerate();guardrails();
   for(const [site,spec] of Object.entries(sites)){
@@ -182,7 +220,8 @@ async function run(){
       const target=at(site,y);
       const src=api.gee(target);
       new vm.Script(src);
-      assert.ok(src.includes(collection)&&src.includes(target.datatake)&&src.includes(target.tile));
+      assert.ok(src.includes(collection)&&src.includes(target.datatake)&&src.includes(target.tile)&&src.includes(target.image));
+      checkScene(site,y,target);
     }
     for(const y of [2020,2021])await pair(site,y);
   }
@@ -191,6 +230,6 @@ async function run(){
     approx(calc.area,r.accepted); approx(calc.agree,r.agree);
     for(const k of ['po','pe','k'])approx(calc[k],r[k],1e-12);
   }
-  console.log('OK • 4096 combined cells, 10000 DW cells, malformed input, GEE syntax, 6 spatial pairs and archive matrices.');
+  console.log('OK • 4096 votes, 10000 DW cases, malformed input, GEE syntax, 27 DW layers, 6 ESA pairs, triple masks, wetland rules and archive matrices.');
 }
 run().catch(e=>{console.error(e);process.exitCode=1});

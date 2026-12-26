@@ -63,7 +63,7 @@ function choose(){
   const site=$('site').value,year=$('year').value,a=areas[site];
   const date=a.dates[year],record=scenes.find(x=>x.date===date);
   if(!record||record.tile!==a.products[year].split('_')[1])throw Error('Çekim kimliği bulunamadı.');
-  return {site,year,date,grid:a.grid,datatake:record.datatake,tile:record.tile,code:site+'-'+year,product:a.products[year]};
+  return {site,year,date,grid:a.grid,datatake:record.datatake,tile:record.tile,image:record.image,code:site+'-'+year,product:a.products[year]};
 }
 function pairs(preferred){
   const both=['2020','2021'].includes(scene.year), options=[];
@@ -77,7 +77,7 @@ async function fetchDW(s){
   const path=areas[s.site].dw[s.year];
   if(!path)return null;
   const f=await get('/uyum/'+path);
-  if(f.site!==s.site||f.date!==s.date||!A.sameGrid(f.grid,s.grid)||!f.image.startsWith(s.datatake+'_')||!f.image.endsWith('_T'+s.tile))throw Error('Dynamic World kimliği farklı.');
+  if(f.site!==s.site||f.date!==s.date||f.year!==s.year||!A.sameGrid(f.grid,s.grid)||f.image!==s.image||!f.image.startsWith(s.datatake+'_')||!f.image.endsWith('_T'+s.tile))throw Error('Dynamic World kimliği farklı.');
   const zipped=Uint8Array.from(atob(f.bytes),v=>v.charCodeAt(0));
   const data=new Uint8Array(await new Response(new Blob([zipped]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
   if(data.length!==s.grid.w*s.grid.h||data.some(v=>v>8))throw Error('Dynamic World katmanı eksik.');
@@ -167,10 +167,32 @@ function render(){
   $('result').hidden=false;$('status').hidden=true;
 }
 function metaHasDW(s){return local.has(s.code)||!!areas[s.site].dw[s.year]}
+function showTriple(layers,s,w,dw){
+  const group=['TE','TD','ED'].map(p=>{
+    const z='TED'.split('').find(k=>!p.includes(k));
+    const q=A.compare(layers[p[0]],layers[p[1]],w,layers[z]);
+    return [sources[p[0]]+' × '+sources[p[1]],q];
+  });
+  const {area,total,mask}=group[0][1];
+  let same=0;
+  for(let i=0;i<w.length;i++)if(mask[i]===1&&layers.T[i]===layers.D[i])same+=w[i];
+  const prop=area?same/area:null;
+  const status=local.has(s.code)?'Yerel':'Yayımlanan';
+  text('dwTitle','Üç harita aynı alanı nasıl sınıflandırdı?');
+  text('tripleScope',name()+' · '+dateText(s.date)+' · Ortak alan '+ha(area)+' ('+pct(area/total)+'). '+($('common').checked?'Harita ve tablo aynı alanı gösteriyor.':'Haritayı bu alanla sınırlamak için yukarıda “Üç ürünün ortak alanı” seçeneğini işaretle.'));
+  table('tripleTable',['Harita çifti','Eşleşen alan','Uyum','Cohen Kappa'],group.map(([label,r])=>[label,ha(r.agree),pct(r.po),metric(r.k,3)]));
+  text('tripleMatch',area?'Üç haritanın da aynı sınıfı gösterdiği alan '+ha(same)+' ('+pct(prop)+').':'Üç haritada ortak alan bulunamadı.');
+  const data=[['Kesit','Tarih','Haritalar','Kesit ha','Ortak ha','Ortak pay','Eşleşen ha','Uyum oranı','Kappa','Sentinel-2','Dynamic World V1','DW kaynağı','WorldCover','TerraTrace eşiği']];
+  for(const [label,r] of [...group,['Üçü de aynı',{agree:same,po:prop,k:null}]])
+    data.push([name(),s.date,label,total,area,area/total,r.agree,r.po,r.k,s.product,dw.image,status,s.year==='2020'?'2020 v100':'2021 v200',55]);
+  $('tripleCsv').onclick=()=>csv(data,'TerraTrace_'+s.code+'_uc_harita'+(status==='Yerel'?'_yerel':''));
+  $('triple').hidden=false;
+}
 async function update(changeSite=false,preferred=''){
   const ticket=++version;
   view=null;
-  $('result').hidden=true;$('status').hidden=false;text('status','Katmanlar hazırlanıyor…');
+  $('result').hidden=true;$('triple').hidden=true;$('status').hidden=false;text('status','Katmanlar hazırlanıyor…');
+  text('dwTitle','Aynı uydu çekimiyle karşılaştır');
   try{
     const s=scene=choose();
     if(changeSite)pairs(preferred||(['2020','2021'].includes(s.year)&&!metaHasDW(s)?'TE':$('pairing').value));
@@ -194,7 +216,7 @@ async function update(changeSite=false,preferred=''){
     }
     const [raw,esa,dw]=await Promise.all([
       get('/gozlem/'+s.site+'.json'),
-      (pair.includes('E')||third)?get('/uyum/'+s.code+'.json').then(f=>A.worldCover(f,s)):null,
+      withE?get('/uyum/'+s.code+'.json').then(f=>A.worldCover(f,s)):null,
       fetchDW(s)
     ]);
     if(ticket!==version)return;
@@ -206,6 +228,7 @@ async function update(changeSite=false,preferred=''){
     const layers={T:t,E:esa,D:dw?.data};
     const a=layers[pair[0]],b=layers[pair[1]],c=third?layers['TED'.split('').find(p=>!pair.includes(p))]:null;
     const q=A.compare(a,b,w,c);
+    if(esa&&dw)showTriple(layers,s,w,dw);
     if(dw)text('dwState',(isLocal?'Yalnız bu sekmede açılan yerel veri':'Yayımlanan çekim')+' · '+dw.image+' · '+dateText(s.date)+'.');
     view={q,w,s,a,b,ls:sources[pair[0]],rs:sources[pair[1]],third,pair,dw};
     render();
@@ -252,6 +275,40 @@ $('archiveCsv').onclick=()=>{
   for(const r of archive)r.mat.forEach((row,i)=>row.forEach((n,j)=>rows.push([r.name,r.date,r.t,r.total,r.accepted,r.agree,r.po,r.k,labels[i],labels[j],n])));
   csv(rows,'TerraTrace_WorldCover_Ornek_Matrisleri');
 };
+async function wetland(){
+  if(!$('wetland').open||!$('wetCsv').disabled||$('wetland').hasAttribute('aria-busy'))return;
+  $('wetland').setAttribute('aria-busy','true');
+  text('wetInfo','Altı karşılaştırma hesaplanıyor…');
+  try{
+    const changes=await get('/uyum/sulak.json');
+    const rows=[],out=[['Alan','Tarih','ESA 90 kuralı','Ortak ha','Eşleşen ha','Uyum oranı','Cohen Kappa']];
+    let max=0;
+    for(const option of $('site').options){
+      const site=option.value,m=areas[site],raw=await get('/gozlem/'+site+'.json');
+      for(const year of ['2020','2021']){
+        const key=site+'-'+year,date=m.dates[year],g=m.grid;
+        const t=A.cells(raw[year],g.w*g.h);
+        const w=A.weights(t,edges[site].weights,m.ha);
+        for(let i=0;i<t.length;i++)if(t[i]===7)t[i]=0;
+        const esa=await A.worldCover(await get('/uyum/'+key+'.json'),{site,year,grid:g});
+        const main=A.compare(t,esa,w);
+        for(const [i,v] of changes[key]){
+          if(!Number.isInteger(i)||esa[i]!==8||!Number.isInteger(v)||v<1||v>7)throw Error('Hücre kodu uyuşmuyor.');
+          esa[i]=v;
+        }
+        const old=A.compare(t,esa,w);
+        max=Math.max(max,Math.abs(main.po-old.po)*100);
+        rows.push([option.text,dateText(date),ha(old.area-main.area),pct(main.po),pct(old.po),metric(main.k,4),metric(old.k,4)]);
+        for(const [label,q] of [['Dışarıda',main],['Çalı ve ot',old]])out.push([option.text,date,label,q.area,q.agree,q.po,q.k]);
+      }
+    }
+    table('wetTable',['Alan','Çekim','Ek alan','Uyum · hariç','Uyum · dahil','κ · hariç','κ · dahil'],rows);
+    text('wetInfo','Altı karşılaştırmada uyum en fazla '+metric(max,3)+' yüzde puan değişti. Ek alan, ikinci hesapta karşılaştırmaya katılan yüzölçümüdür.');
+    $('wetCsv').onclick=()=>csv(out,'TerraTrace_ESA90');
+    $('wetCsv').disabled=false;
+  }catch(err){text('wetInfo','Hesap tamamlanamadı. '+err.message)}
+  finally{$('wetland').removeAttribute('aria-busy')}
+}
 async function init(){
   [areas,scenes,edges,archive]=await Promise.all(['alanlar','sahneler','/veri/degisim','ornek'].map(k=>get((k[0]==='/'?k:'/uyum/'+k)+'.json')));
   const p=url.searchParams;
@@ -262,6 +319,8 @@ async function init(){
   $('pairing').onchange=$('common').onchange=()=>update();
   table('samples',['Alan','Tarih veya yıl','Puan','Örnek','Kapsam','Uyum','Kappa'],archive.filter(x=>x.t||x.name==='Yedi kesit').map(x=>[x.name,x.date.length===4?x.date:dateText(x.date),x.t?'≥ 55':'Tümü',metric(x.accepted,0),pct(x.cover),pct(x.po),metric(x.k,3)]));
   table('cross',['TerraTrace','WorldCover','Dynamic World'],labels.map((n,i)=>[n,['10','20, 30','40','50','60','80'][i],['1','2, 5','4','6','7','0'][i]]));
+  $('wetland').ontoggle=wetland;
+  if($('wetland').open)wetland();
   await update(true,p.get('urun'));
 }
 init().catch(e=>text('status','Veri yüklenemedi. '+e.message));

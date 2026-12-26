@@ -54,7 +54,9 @@ Senaryolar tam kesit üzerinde hesaplanır ve sonra seçilen sınıra kırpılı
 
 Çökertme, Akbelen ve Bafa’da 2020 ve 2021 yıllık ESA WorldCover haritaları ile TerraTrace’in ağustos sınıflarını aynı 20 m hücrelerde inceleyebilirsiniz. Matris hücreleri haritada seçilebilir. Hektar tablosu CSV, uyum haritası GeoTIFF olarak indirilir. Yedi kesitlik örnek testi ile kesit içindeki alan hesabı ayrı gösterilir. WorldCover eğitimde kullanıldığı için uyum puanları bağımsız saha doğruluğu sağlamaz.
 
-Üç kesitin 2018–2026 ağustos çekimleri için Dynamic World V1 verisi aynı karo ve çekim koduyla eşleştirilir. Seçili görüntünün Earth Engine betiği, Code Editor’da GeoJSON üretir. Dosya tarayıcıda işlenir. Hesap bilgisi veya API anahtarı uygulamaya girilmez. Yüklenen katman bu oturuma özeldir. Tekil sahne bulunmazsa o tarih için puan üretilmez.
+Üç kesitin 2018–2026 ağustos çekimlerine ait 27 Dynamic World V1 katmanını [haritada açabilirsiniz](https://terratrace.tugcetay.tr/dogrulama?alan=cokertme&yil=2021&urun=TD&ortak=1). 2020 ve 2021 için üç ürünün ortak alanı ayrıca hesaplanır. Bu alanda üç harita çiftinin uyumu, Cohen Kappa katsayıları ve üçünün aynı sınıfı verdiği yüzölçümü birlikte gösterilir. Yöntem bölümünde ESA 90 sulak alan sınıfının etkisi incelenebilir.
+
+Yayımlanan sonuçları görmek için Google hesabı gerekmez. Kendi çekim kontrolünüzü yapmak için seçili görüntünün Earth Engine betiğini Code Editor’da çalıştırabilirsiniz. GeoJSON dosyası tarayıcıda işlenir. Hesap bilgisi veya API anahtarı uygulamaya girilmez. Yüklenen yerel katman bu oturuma özeldir. Tam görüntü kimliği eşleşmeyen dosyalar kabul edilmez.
 
 Dış ürünler [ESA WorldCover](https://esa-worldcover.org/en/data-access) ve [Google Dynamic World V1](https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1) için [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) geçerlidir. Contains modified Copernicus Sentinel data. Ortak sınıflar ve kapsam kuralları uygulamanın yöntem bölümündedir.
 

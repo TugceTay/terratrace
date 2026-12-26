@@ -49,6 +49,7 @@ def fetch(ee, scene, site, grid):
     matches = (ee.ImageCollection(COLLECTION).filterDate(day, end)
                .filter(ee.Filter.stringStartsWith('system:index', prefix))
                .filter(ee.Filter.stringEndsWith('system:index', suffix))
+               .filter(ee.Filter.eq('system:index', scene['image']))
                .aggregate_array('system:index').getInfo())
     if len(matches) != 1 or not re.fullmatch(prefix+r'\d{8}T\d{6}'+suffix, matches[0]):
         raise ValueError(f'Tekil çekim bulunamadı ({len(matches)} sonuç)')

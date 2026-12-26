@@ -731,7 +731,7 @@
   {
     "path": "dist/dogrulama.html",
     "parts": [],
-    "sha256": "c37f619e6353b2a3e91cc9c9ea9b3ac03eae21742e9ca4157e824afc9cdd8c07"
+    "sha256": "7665d9a3f2c470fa322f06e4f51722c6da417daee0bd70a4d71313c134de1aad"
   },
   {
     "path": "dist/uyum/akbelen-2020.json",
@@ -746,7 +746,7 @@
   {
     "path": "dist/uyum/alanlar.json",
     "parts": [],
-    "sha256": "072d54c9a89af3770caaf724af377513f399548dba03810db4cd2483770502cc"
+    "sha256": "7e45b4ffa8169401ef8d65044aa13705a661fa3f0e1b57613b287ecd76882591"
   },
   {
     "path": "dist/uyum/bafa-2020.json",
@@ -771,7 +771,7 @@
   {
     "path": "dist/uyum/hesap.js",
     "parts": [],
-    "sha256": "fce05ca03a7c8612048037be140b54d14e26d3946e12ea14c0f5ef2c7d3e35a2"
+    "sha256": "e69b6a4a0abd4b74bf3452d0b79f136516d98a43fb7550ed816175b846a5286e"
   },
   {
     "path": "dist/uyum/ornek.json",
@@ -781,7 +781,7 @@
   {
     "path": "dist/uyum/sahneler.json",
     "parts": [],
-    "sha256": "89313681810a2a23d3db2f17245f49300ee9819401809d540e2cd9a89f11e8d5"
+    "sha256": "8dfbee1523fa882a63fbadd7df6fb7c31eb0824b3a036373ed67ac13c1f827a5"
   },
   {
     "path": "dist/uyum/sayfa.css",
@@ -791,6 +791,146 @@
   {
     "path": "dist/uyum/sayfa.js",
     "parts": [],
-    "sha256": "62ee81cd664aacd34d6aca683249ce650bc7df5dc62e948f8618b533eb88ba72"
+    "sha256": "e41938acd7a667d9c67966078ec54bf253020f624b25d1c786515d801913eadc"
+  },
+  {
+    "path": "dist/uyum/sulak.json",
+    "parts": [],
+    "sha256": "ca63e1aecbd551ca7708842c94e4ec3496dc800c3cb2ab512e4d7b3addf57c2f"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2018.json",
+    "parts": [],
+    "sha256": "8e8823626f3a999c42551a2800243bc6c349e881b5e8b9ed8166405a7a148171"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2019.json",
+    "parts": [],
+    "sha256": "908695e0841935b7c7b8d2c49bfa778dc24732027a2d870d2e47af479f1e93bf"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2020.json",
+    "parts": [],
+    "sha256": "1913997e5e4b47fa66efefd952d1f12ab39e326b09353a8dd2b9ad3d4ec0925c"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2021.json",
+    "parts": [],
+    "sha256": "bec66f6463e28ddb71d3b1d299d1316c295f437968254acf6356ab48f4c154f3"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2022.json",
+    "parts": [],
+    "sha256": "09340819030fc06a551276e31cf98a5225d4d323759c4a6b1289228ea3019715"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2023.json",
+    "parts": [],
+    "sha256": "4ef79b331ccc90439a2cb74cbbc36f4649401ef91ef77a52d4a2d3996d598d6f"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2024.json",
+    "parts": [],
+    "sha256": "243b6d32235e970d0de448a9f7e6450d602c404e8ebfbb46b3eaa2ba2908054f"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2025.json",
+    "parts": [],
+    "sha256": "bbc6b61832f54a335bb841c5ba4811e212f8d6bd9dc654473e82c50c1c00373f"
+  },
+  {
+    "path": "dist/uyum/dw-akbelen-2026.json",
+    "parts": [],
+    "sha256": "5ec560d7fe2c96ad8c928c7bc7794525667daecd279828d4b2d2790f7006e4f0"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2018.json",
+    "parts": [],
+    "sha256": "81c94f5ad88839b4d7e285a0afeb00f066f2d36fb6e50282aa7b738c027d6bd9"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2019.json",
+    "parts": [],
+    "sha256": "391ebeb905deb3737d489baf45448e5f631c0cad84f32687817ba5a50d46ea34"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2020.json",
+    "parts": [],
+    "sha256": "0660a409869e6596414350d97bda74d695e9d6375a886caf956ed238bf540e11"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2021.json",
+    "parts": [],
+    "sha256": "3c240c851827ec490bf0b83fc67c19179dcdd4a8245d0268ad01d30cd324f922"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2022.json",
+    "parts": [],
+    "sha256": "f9cff66bb6fa1dfb2b5c6cb7427f7c3dceb5a4bb258d0410b58774da9f4220ca"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2023.json",
+    "parts": [],
+    "sha256": "868a7b8731569df40a4efc645e3935413b1a2c7a79ce2314b2c1744ff870e487"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2024.json",
+    "parts": [],
+    "sha256": "93b5fa390bbd50c0dd42c0b3ca8361d7c592de0cebd2c09d86ef48396bba9cd9"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2025.json",
+    "parts": [],
+    "sha256": "dbbf4313b1577f6a2b6c59252349dd8dbbdede2ab83559e990c00d1c5f863056"
+  },
+  {
+    "path": "dist/uyum/dw-bafa-2026.json",
+    "parts": [],
+    "sha256": "f61299a210e5145d06f1c6a847f7268117f4ab9377a965e1af8dc1bbd675f943"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2018.json",
+    "parts": [],
+    "sha256": "c83b9ad2f2655722869025239a22f3777e3b33ebd2b7339b6b3653e6f3238d8f"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2019.json",
+    "parts": [],
+    "sha256": "c53a28e6246e5381fe2fb555a3601fbd34574ced00c3f81e9cd1bc087860b760"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2020.json",
+    "parts": [],
+    "sha256": "a8e959372507633dbc460d3fc17aaa331b59dd1e49720faea2d25bdf35aae0f5"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2021.json",
+    "parts": [],
+    "sha256": "0b353e7b0de79ae3da8987201e8b0a4c6f80e9bb00d3d4c2c49ca16e26595ee3"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2022.json",
+    "parts": [],
+    "sha256": "39ad7aaa1b88aff0728a279181abdca1405ec21070291e1dd55c5b9d98e6fffd"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2023.json",
+    "parts": [],
+    "sha256": "d1373506d55472c85d86068d9e280793d97f91f3b7396b297b0cb36b8dc4c3e1"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2024.json",
+    "parts": [],
+    "sha256": "9287cae9309da5959ce23f3f7a1669c92e89af4c319a924275c743f007f7b73f"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2025.json",
+    "parts": [],
+    "sha256": "ace94f5908be0213f5fe010c9a0e8dcea1216f31f1b52ef54ee31913271ef745"
+  },
+  {
+    "path": "dist/uyum/dw-cokertme-2026.json",
+    "parts": [],
+    "sha256": "ce4226bebc101f27ba2ffa4c5f5025d2aece982eb9f204d7121ffadce98ff233"
   }
 ]

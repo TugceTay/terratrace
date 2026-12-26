@@ -55,7 +55,7 @@ const MapAgreement = (() => {
       const p=f?.properties;
       check(f?.type==='Feature'&&p&&p.format==='TT-DW-1'&&p.collection===collection&&p.site===site&&p.date===date,'Kesit veya tarih farklı. Doğru alanı ve yılı seçin.');
       check(p.crs==='EPSG:'+g.epsg&&p.left===g.x0&&p.top===g.y0&&p.width===g.w*2&&p.height===g.h*2&&p.cell===10,'Dynamic World ızgarası farklı.');
-      check(typeof p.image==='string'&&/^\d{8}T\d{6}_\d{8}T\d{6}_T\d{2}[A-Z]{3}$/.test(p.image)&&p.image.startsWith(datatake+'_')&&p.image.endsWith('_T'+tile)&&(!image||image===p.image),'Sentinel-2 çekimi veya karo eşleşmiyor.');
+      check(typeof p.image==='string'&&/^\d{8}T\d{6}_\d{8}T\d{6}_T\d{2}[A-Z]{3}$/.test(p.image)&&p.image.startsWith(datatake+'_')&&p.image.endsWith('_T'+tile)&&p.image===scene.image&&(!image||image===p.image),'Sentinel-2 çekimi, veri şeridi veya karo eşleşmiyor.');
       image=p.image;
       const block=typeof p.rows==='string'?JSON.parse(p.rows):p.rows;
       check(Number.isInteger(p.start)&&p.start>=0&&Array.isArray(block)&&block.length>0&&p.start+block.length<=rows.length,'Satır aralığı geçersiz.');
@@ -117,12 +117,13 @@ const MapAgreement = (() => {
     const {site,date,datatake,tile,grid:g}=scene;
     return `// TerraTrace • ${site} • ${date} • Dynamic World V1
 // Yalnızca aynı Sentinel-2 çekimi ve karosu. Yakın tarihe geçilmez.
-var spec = ${JSON.stringify({site,date,datatake,tile,grid:g})};
+var spec = ${JSON.stringify({site,date,datatake,tile,grid:g,image:scene.image})};
 var collection = 'GOOGLE/DYNAMICWORLD/V1';
 var candidates = ee.ImageCollection(collection)
   .filterDate(spec.date, ee.Date(spec.date).advance(1,'day'))
   .filter(ee.Filter.stringStartsWith('system:index',spec.datatake + '_'))
-  .filter(ee.Filter.stringEndsWith('system:index','_T' + spec.tile));
+  .filter(ee.Filter.stringEndsWith('system:index','_T' + spec.tile))
+  .filter(ee.Filter.eq('system:index',spec.image));
 candidates.aggregate_array('system:index').evaluate(function(ids, error) {
   if (error) {print(error);return;}
   if (ids.length !== 1) {print('Tam bir çekim bekleniyor. Bulunan kayıtlar',ids);return;}

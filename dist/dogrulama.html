@@ -126,11 +126,18 @@ SOFTWARE.-->
 </div>
 <section class="block" id="dynamic">
  <div class="eyebrow">02 &nbsp;/&nbsp; GOOGLE DYNAMIC WORLD</div>
- <h2>Aynı uydu çekimiyle karşılaştır</h2>
+ <h2 id="dwTitle">Aynı uydu çekimiyle karşılaştır</h2>
+ <div id="triple" hidden>
+  <p id="tripleScope"></p>
+  <div class="scroll" role="region" aria-label="Üç haritanın ortak alanında ikili uyum" tabindex="0"><table id="tripleTable"></table></div>
+  <p id="tripleMatch"></p>
+  <button id="tripleCsv" class="outline">Ortak alan sonuçları · CSV ↓</button>
+ </div>
  <p id="dwState"></p>
  <details id="dwControls"><summary>Earth Engine’den veri al ve yerel olarak incele</summary>
  <p id="sceneInfo" class="mono"></p>
- <ol><li>Tarih listesindeki DW kısaltması Dynamic World’ü gösterir. Seçili alanın kodunu kopyala. <a class="inline" href="https://code.earthengine.google.com/" target="_blank" rel="noopener noreferrer">Earth Engine Code Editor</a> içinde etkin projenle boş bir betikte çalıştır.</li>
+ <p>Yayımlanan katmanlar herkesin erişimine açık. Aynı çekimi kendi hesabınla yeniden incelemek istersen aşağıdaki adımları izle.</p>
+ <ol><li>Seçili alanın kodunu kopyala. <a class="inline" href="https://code.earthengine.google.com/" target="_blank" rel="noopener noreferrer">Earth Engine Code Editor</a> içinde etkin projenle boş bir betikte çalıştır.</li>
  <li>Konsoldaki indirme bağlantısından GeoJSON dosyasını al. Tam bir çekim bulunamazsa yakın tarihe otomatik geçilmez.</li>
  <li>Dosyayı aşağıdan seç. Veriler bu sekmede işlenir, sunucuya aktarılmaz. Sayfayı yenileyince yerel katman silinir.</li></ol>
  <div class="actions"><button id="copy">Kodu kopyala</button><button id="script">Betiği indir · JS</button>
@@ -157,6 +164,12 @@ SOFTWARE.-->
  <p>ESA 2020 v100 ve 2021 v200 farklı algoritmalarla üretilmiş yıllık haritalardır. Günlük çekimle aralarındaki fark, özellikle yangın ve hasat dönemlerinde doğrudan arazi değişimi olarak yorumlanamaz.</p></details>
  <details><summary>Ortak sınıflar ve dışlanan kodlar</summary><table id="cross"></table>
  <p>ESA 70, 90, 95, 100 ve Dynamic World 3, 8 kodları dışarıda tutuldu. Önceki örnek testinde ESA 90 çalı ve ot grubundaydı. Ağaç sınıfına bahçeler girebilir. Çıplak alan tek başına maden kanıtı değildir. WorldCover kalıcı suyu, Dynamic World çekim sırasındaki suyu gösterir.</p></details>
+ <details id="wetland"><summary>Sulak alan sınıfı sonucu ne kadar etkiliyor?</summary>
+ <p>İlk hesapta otsu sulak alanları (ESA kodu 90) dışarıda bıraktık. İkinci hesapta aynı pikselleri çalı ve ot grubuna ekledik. Her sütunda TerraTrace ile WorldCover’ın o kurala göre karşılaştırılabilen alanını kullandık. Model eşiği iki hesapta da 55.</p>
+ <p id="wetInfo" role="status"></p>
+ <div class="scroll" tabindex="0" role="region" aria-label="Sulak alan kuralı karşılaştırması"><table id="wetTable"></table></div>
+ <button id="wetCsv" class="outline" disabled>İki hesabın sonuçlarını indir · CSV</button>
+ </details>
  <details><summary>Bağımsız doğrulama hangi aşamada?</summary><p>Çökertme ve Akbelen’de ağaç tacı, Bafa’da açık su için toplam 600 nokta hazırlandı. İki yorumcunun bağımsız kararları tamamlanana kadar saha doğruluğu yayımlanmıyor. Altı sınıf için ayrı bir hücre değerlendirmesi gerekiyor.</p></details>
  <details><summary>Kaynaklar ve lisanslar</summary>
  <p><a class="inline" href="https://esa-worldcover.org/en/data-access">ESA WorldCover</a> project 2020 / 2021. Contains modified Copernicus Sentinel data (2020, 2021) processed by ESA WorldCover consortium. N36E027 karosu, sınıf birleştirme ve 20 m ızgaraya dönüşüm.</p>
